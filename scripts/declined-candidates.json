@@ -1309,6 +1309,26 @@
       "url": "https://github.com/PantaRhei/inFactory-TH-RF-Spoofer-HackRF-One",
       "reason": "0 stars; single-device RF spoofer, too narrow.",
       "date": "2026-11-28"
+    },
+    {
+      "url": "https://github.com/tylerwatt12/Open25-DM32",
+      "reason": "Amateur-radio firmware for a handheld transceiver, not a security tool or resource.",
+      "date": "2026-11-29"
+    },
+    {
+      "url": "https://github.com/Haykal260304/3utools-pro",
+      "reason": "Closed-source commercial device-management toolkit with no open-source community edition.",
+      "date": "2026-11-29"
+    },
+    {
+      "url": "https://github.com/sammwyy/xvalkyrie",
+      "reason": "Game-console compatibility layer, not embedded security.",
+      "date": "2026-11-29"
+    },
+    {
+      "url": "https://github.com/riyadhHDA/wichforks",
+      "reason": "Guide to Nintendo Switch emulator forks, not embedded security.",
+      "date": "2026-11-29"
     }
   ]
 }
