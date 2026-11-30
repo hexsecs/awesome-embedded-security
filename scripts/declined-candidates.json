@@ -1329,6 +1329,61 @@
       "url": "https://github.com/riyadhHDA/wichforks",
       "reason": "Guide to Nintendo Switch emulator forks, not embedded security.",
       "date": "2026-11-29"
+    },
+    {
+      "url": "https://github.com/thingsboard/thingsboard-gateway",
+      "reason": "General IoT gateway platform, not a security tool.",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://github.com/STMicroelectronics/stm32-mw-mcuboot",
+      "reason": "Vendor packaging of MCUboot, which is already listed.",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://github.com/Mattbusel/remoteid",
+      "reason": "Drone Remote ID spoofing experiment, 1 star and no adoption yet.",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://github.com/Mattbusel/remoteid-sentinel",
+      "reason": "Counter-UAS Remote ID analyzer, 0 stars and no adoption yet.",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://github.com/Little-Sufi/ESP32-R3X",
+      "reason": "ESP32 wireless security platform, 0 stars and no adoption yet.",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://github.com/anubisdarkwatch/RayScout",
+      "reason": "RF wardriving hub, 0 stars and no adoption yet.",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://github.com/at0m-b0mb/Orthrus-CardputerAdv",
+      "reason": "Handheld LoRaWAN assessment tool, 4 stars and no adoption yet.",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://github.com/salrashid123/tpm2",
+      "reason": "Personal collection of TPM2 code samples, not a tool.",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://github.com/salrashid123/cloud_auth_tpm",
+      "reason": "Cloud auth library using TPM credentials, not embedded-specific.",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://github.com/jeremyhahn/go-trusted-platform",
+      "reason": "Zero-trust SDN platform with device attestation, not embedded-specific.",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://github.com/nsacyber/RIM-Tool",
+      "reason": "TCG RIM creation tool for enterprise attestation verifiers like HIRS, not embedded security.",
+      "date": "2026-11-30"
     }
   ]
 }
