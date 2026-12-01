@@ -1409,6 +1409,11 @@
       "url": "https://github.com/sktelecom/bomlens",
       "reason": "General SBOM generator with firmware support; overlaps Syft already listed, 33 stars.",
       "date": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/ivica00/bionz-x-research",
+      "reason": "Camera firmware reverse engineering without a security angle; owner declined 2026-12-01 \u2014 not security.",
+      "date": "2026-12-01"
     }
   ]
 }
