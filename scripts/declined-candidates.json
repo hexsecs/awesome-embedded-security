@@ -1384,6 +1384,31 @@
       "url": "https://github.com/nsacyber/RIM-Tool",
       "reason": "TCG RIM creation tool for enterprise attestation verifiers like HIRS, not embedded security.",
       "date": "2026-11-30"
+    },
+    {
+      "url": "https://github.com/vc-teahouse/Baseband-guard",
+      "reason": "Android kernel LSM blocking partition writes; Android OS hardening, not baseband firmware security.",
+      "date": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/sgxgsx/mapAccountHijack",
+      "reason": "Single-attack Bluetooth MAP PoC with no license; narrow and unlicensed.",
+      "date": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/GANGMU-SBOM/gangmu",
+      "reason": "Embedded SBOM generator, 11 stars and two months old; no adoption yet.",
+      "date": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/yslxotwod/IMSIsting",
+      "reason": "Cellular security toolkit, self-described work in progress with 28 stars; too early.",
+      "date": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/sktelecom/bomlens",
+      "reason": "General SBOM generator with firmware support; overlaps Syft already listed, 33 stars.",
+      "date": "2026-12-01"
     }
   ]
 }
