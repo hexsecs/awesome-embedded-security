@@ -424,6 +424,7 @@ Topics covered include firmware extraction and fuzzing, secure boot and root of 
 ### Wi-Fi Tools
 
 * [ESP32 Marauder](https://github.com/justcallmekoko/ESP32Marauder) - A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32.
+* [ESP32WifiPhisher](https://github.com/Alexxdal/ESP32WifiPhisher) - Headless WiFi, BLE and network pentest suite for ESP32 with a browser-flashable web UI — recon, Evil Twin/Karma, full deauth arsenal, handshake/PMKID capture, BLE spam, host discovery and port scanning.
 * [GhostESP](https://github.com/GhostESP-Revival/GhostESP) - ESP-IDF-native Wi-Fi and BLE assessment firmware for ESP32 boards, with live capture streaming to Wireshark, on-device PCAP handling, and wardriving support across a wide range of board targets.
 * [openwifi](https://github.com/open-sdr/openwifi) - Open-source IEEE 802.11 Wi-Fi baseband implementation for FPGA and SDR platforms, enabling low-level wireless research and custom access-point builds.
 * [Pwnagotchi](https://pwnagotchi.ai/) - A2C-based “AI” powered by bettercap and running on a Raspberry Pi Zero W that learns from its surrounding WiFi environment in order to maximize the crackable WPA key material it captures.
