@@ -1412,8 +1412,18 @@
     },
     {
       "url": "https://github.com/ivica00/bionz-x-research",
-      "reason": "Camera firmware reverse engineering without a security angle; owner declined 2026-12-01 \u2014 not security.",
+      "reason": "Camera firmware reverse engineering without a security angle; owner declined 2026-12-01 — not security.",
       "date": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/H4lo/awesome-IoT-security-article",
+      "reason": "Uncurated link dump of mostly Chinese-language blog posts, including a paid-community promotion; not a substantive curated resource.",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://github.com/hypery11/flipper-tesla-fsd",
+      "reason": "Tesla feature-unlock mod (autopilot nag killer, FSD region unlock), not a security research tool.",
+      "date": "2026-12-02"
     }
   ]
 }
