@@ -1412,7 +1412,7 @@
     },
     {
       "url": "https://github.com/ivica00/bionz-x-research",
-      "reason": "Camera firmware reverse engineering without a security angle; owner declined 2026-12-01 — not security.",
+      "reason": "Camera firmware reverse engineering without a security angle; owner declined 2026-12-01 \u2014 not security.",
       "date": "2026-12-01"
     },
     {
@@ -1424,6 +1424,16 @@
       "url": "https://github.com/hypery11/flipper-tesla-fsd",
       "reason": "Tesla feature-unlock mod (autopilot nag killer, FSD region unlock), not a security research tool.",
       "date": "2026-12-02"
+    },
+    {
+      "url": "https://github.com/morluto/awesome-reverse-engineering",
+      "reason": "General reverse-engineering list, not embedded-security specific; overlaps the listed FKIE Embedded and IoT Security list.",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/h5i-dev/h5i",
+      "reason": "General formal-verification framework for servers, embedded devices and GPUs; not embedded-security specific.",
+      "date": "2026-12-03"
     }
   ]
 }
