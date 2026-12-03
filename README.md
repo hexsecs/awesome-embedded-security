@@ -124,6 +124,7 @@ Topics covered include firmware extraction and fuzzing, secure boot and root of 
 * [Auditor](https://github.com/GrapheneOS/Auditor) - Hardware-based attestation app for Android that verifies a device's verified boot state and OS integrity from a second device.
 * [AVB (Android Verified Boot)](https://android.googlesource.com/platform/external/avb/+/master/README.md) - Reference implementation and design guidance for chained trust and verified partitions in embedded Android systems.
 * [MCUboot](https://github.com/mcu-tools/mcuboot) - Secure bootloader for 32-bit microcontrollers supporting signed images, rollback protection, and measured boot flows.
+* [meta-imx-secure](https://github.com/embetrix/meta-imx-secure) - Yocto layer providing a security-hardened baseline for NXP i.MX images, with a signed boot chain, verified and encrypted storage, runtime integrity checks, and OTA updates.
 * [meta-raspberrypi-secure](https://github.com/embetrix/meta-raspberrypi-secure) - Yocto layer providing a security-hardened baseline for Raspberry Pi images, with a signed boot chain, verified and encrypted storage, runtime integrity checks, and A/B updates.
 * [Punchboot](https://github.com/jonasblixt/punchboot) - Secure bootloader for NXP i.MX systems that verifies signed images in the boot chain, with A/B updates and automatic rollback.
 * [rpi-sb-provisioner](https://github.com/raspberrypi/rpi-sb-provisioner) - Automated provisioning station that programs secure boot and storage encryption on Raspberry Pi devices over USB.
@@ -418,6 +419,7 @@ Topics covered include firmware extraction and fuzzing, secure boot and root of 
 * [inspectrum](https://github.com/miek/inspectrum) - Offline analyser for captured IQ recordings, with cursors for measuring symbol rates and extracting bits from an unknown modulation.
 * [Maia SDR](https://maia-sdr.org/) - Open-source FPGA-based SDR project focusing on the ADALM Pluto.
 * [PortaPack Mayhem](https://github.com/portapack-mayhem/mayhem-firmware) - Community firmware for the HackRF PortaPack that turns the radio into a standalone handheld tool with apps for signal analysis, replay, and protocol decoding.
+* [RF Swift](https://rfswift.io/) - Cross-platform RF security lab bundling 200+ radio and hardware tools as containers or native Nix environments, with a desktop workbench and a remote-agent mode.
 * [SDR++](https://www.sdrpp.org/) - Cross-platform SDR receiver with a modular plugin architecture.
 * [SDRangel](https://www.sdrangel.org/) - Multi-mode SDR frontend with transmit support and decoders for ADS-B, AIS, DMR, POCSAG, and other protocols encountered in embedded and IoT radio work.
 * [SigDigger](https://github.com/BatchDrake/SigDigger) - Real-time signal analyser with FSK, PSK, and ASK demodulation and no GNU Radio dependency, aimed at characterising unknown transmissions.
