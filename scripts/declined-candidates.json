@@ -1434,6 +1434,21 @@
       "url": "https://github.com/h5i-dev/h5i",
       "reason": "General formal-verification framework for servers, embedded devices and GPUs; not embedded-security specific.",
       "date": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/brunnojob/revscope",
+      "reason": "General reverse-engineering field guide, not embedded-security specific; overlaps the already-listed FKIE Embedded and IoT Security list.",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/on-my-machine-works/kali-on-cardputerzero",
+      "reason": "Opinionated Kali Linux image for a handheld M5Stack device; a general pentesting distro, not an embedded-security tool.",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/iampaulc/open-camera-firmware",
+      "reason": "Camera firmware reverse-engineering and modding toolkit; device customization, not security research.",
+      "date": "2026-12-04"
     }
   ]
 }
