@@ -138,6 +138,7 @@ Topics covered include firmware extraction and fuzzing, secure boot and root of 
 * [Grype](https://github.com/anchore/grype) - Vulnerability scanner that consumes SBOMs to identify known CVEs in firmware dependencies.
 * [in-toto](https://in-toto.io/) - Framework for supply chain integrity that records signed provenance steps and enforces layout verification.
 * [mithril](https://github.com/nmatt0/mithril) - Offline static scanner for firmware contents that recovers embedded secrets, SBOMs, CVEs, licenses, and weak or leaked keys from single files or unpacked root filesystems.
+* [pqscan](https://github.com/VYefimenko/pqscan) - Scans compiled firmware and binaries for cryptographic algorithms without source code, reading machine code across MIPS, ARM, AArch64, PowerPC, and RISC-V to catch constants that byte searches miss; flags quantum-vulnerable algorithms and emits a CycloneDX CBOM. Pure Python with no dependencies, runs offline.
 * [Sigstore Cosign](https://github.com/sigstore/cosign) - Tooling for keyless signing and verification of firmware/container artifacts in CI/CD pipelines.
 * [Syft](https://github.com/anchore/syft) - SBOM generator for filesystems and artifacts, useful for firmware package/component inventories.
 
