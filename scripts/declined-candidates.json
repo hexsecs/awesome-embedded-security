@@ -1449,6 +1449,11 @@
       "url": "https://github.com/iampaulc/open-camera-firmware",
       "reason": "Camera firmware reverse-engineering and modding toolkit; device customization, not security research.",
       "date": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/arpitxp/Bruce-Smoochie-esp32",
+      "reason": "ESP32-S3 hardware build running the already-listed Bruce firmware; a deck variant, not a new tool.",
+      "date": "2026-12-05"
     }
   ]
 }
