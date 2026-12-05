@@ -177,6 +177,7 @@ Topics covered include firmware extraction and fuzzing, secure boot and root of 
 * [Metasploit](https://github.com/rapid7/metasploit-framework) - Open source penetration testing framework (BSD licensed) maintained by Rapid7, with modules for exploiting vulnerabilities, scanning, and post-exploitation across embedded Linux and IoT targets.
 * [onepct](https://github.com/evanslify/onepct) - Tooling for LLM-assisted vulnerability discovery in IoT and embedded firmware, open-sourced from a Black Hat USA talk: capability graphs that synthesize findings into attack chains, reseeding of findings across context compactions, and schema-validated subagent contracts.
 * [OOBscan](https://github.com/runZeroInc/oobscan) - Scanner for out-of-band management devices (BMCs, IP-KVMs, PDUs) that audits IPMI exposure and reproduces the findings of the Black Hat USA 2026 "Lights Out" BMC research.
+* [Treasure Map](https://github.com/JoeyZzZzZz/treasure-map) - Static analysis that maps dangerous call sites across an unpacked firmware image and serves the findings over MCP for AI agents, with function-level patch diffing between versions.
 
 ### Firmware Taint Analysis
 
