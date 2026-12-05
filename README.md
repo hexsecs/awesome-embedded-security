@@ -381,6 +381,7 @@ Topics covered include firmware extraction and fuzzing, secure boot and root of 
 
 ### NFC and RFID
 
+* [BomberCat](https://github.com/ElectronicCats/BomberCat) - Open-hardware RP2040 board with an NXP PN7150 NFC controller and an ESP32 co-processor that reads, emulates, and relays NFC cards (including NFCGate relays over Wi-Fi) and replays magnetic-stripe tracks, for authorized audits of contactless readers and payment terminals.
 * [libnfc](https://github.com/nfc-tools/libnfc) - Platform-independent NFC library covering ISO14443-A/B, FeliCa, and MIFARE, and the foundation most other NFC tooling builds on.
 * [MFCUK](https://github.com/nfc-tools/mfcuk) - Implementation of the Dark Side attack, recovering a first MIFARE Classic key when none is known.
 * [MFOC](https://github.com/nfc-tools/mfoc) - Nested attack that recovers the remaining MIFARE Classic sector keys once one key is known; pairs with MFCUK.
@@ -392,6 +393,7 @@ Topics covered include firmware extraction and fuzzing, secure boot and root of 
 
 * [Awesome Flipper Zero](https://github.com/RogueMaster/awesome-flipperzero-withModules) - A collection of Awesome resources for the Flipper Zero device.
 * [Bruce](https://bruce.computer/) - Powerful open-source ESP32 firmware designed for offensive security and Red Team operations.
+* [CatSniffer](https://github.com/ElectronicCats/CatSniffer) - Open-hardware USB stick pairing a TI CC1352P7 and a Semtech SX1262 behind an RP2040 for sniffing, communicating with, and attacking Zigbee, Thread, BLE, LoRa, and Sub-1 GHz IoT devices, with Wireshark extcap integration and official support in NCC Group's Sniffle.
 * [ChameleonUltra](https://github.com/RfidResearchGroup/ChameleonUltra) - Pocket friendly powerful LF and HF emulation & manipulation tool which is based on the open-source project ChameleonMini.
 * [cyber-controller](https://github.com/LxveAce/cyber-controller) - Dashboard for flashing, controlling, and coordinating ESP32 security firmware (Marauder, Bruce, GhostESP), Flipper Zero, and Raspberry Pi hardware from one place.
 * [Flipper Zero](https://docs.flipper.net/) - Portable multi-tool for pentesters and geeks in a toy-like body. It loves hacking digital stuff, such as radio protocols, access control systems, hardware and more.
