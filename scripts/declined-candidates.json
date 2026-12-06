@@ -1454,6 +1454,51 @@
       "url": "https://github.com/arpitxp/Bruce-Smoochie-esp32",
       "reason": "ESP32-S3 hardware build running the already-listed Bruce firmware; a deck variant, not a new tool.",
       "date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/yslxotwod/IMSIsting",
+      "reason": "Cellular security toolkit, 36 stars and seven weeks old; the author states no module has been run against a real radio and all over-the-air paths are untested. Worth reconsidering if it matures.",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://github.com/H4lo/awesome-IoT-security-article",
+      "reason": "IoT security article collection, mostly Chinese-language with a paid community pitch; overlaps the already-listed fkie-cad Embedded and IoT Security list.",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://github.com/yasindce1998/Barzakh",
+      "reason": "Firmware research platform, 14 stars with vague scope and no demonstrated track record; worth reconsidering if it matures.",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://github.com/xuange-hu/vehsec",
+      "reason": "Vehicle security toolkit, 1 star and created today; unproven.",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://github.com/bkuschak/cmsis_dap_tcp_esp32",
+      "reason": "CMSIS-DAP debug probe over TCP on ESP32; a debug tool, not a security resource.",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://github.com/bytespider/Meross",
+      "reason": "Single-device smart plug investigation, not reusable tooling.",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://github.com/lamco-admin/lamboot",
+      "reason": "Memory-safe UEFI bootloader for Linux desktops; desktop UEFI, not embedded.",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://github.com/iamjosephmj/DeviceIntelligence",
+      "reason": "Android root and emulator detection SDK, not embedded security.",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://github.com/jowinjohnchemban/mitoolkit",
+      "reason": "Phone bootloader unlock toolkit for Xiaomi devices, not embedded security research.",
+      "date": "2026-12-06"
     }
   ]
 }
