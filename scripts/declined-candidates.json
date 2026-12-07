@@ -1499,6 +1499,36 @@
       "url": "https://github.com/jowinjohnchemban/mitoolkit",
       "reason": "Phone bootloader unlock toolkit for Xiaomi devices, not embedded security research.",
       "date": "2026-12-06"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=NXPxk79eFbU",
+      "reason": "YouTube tutorial video, not a conference talk; no fitting section.",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://labs.infoguard.ch/posts/lenovo_docking_station_persistence/",
+      "reason": "Single-vendor research write-up; list has no section for individual disclosure posts.",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://github.com/SuryajithSV/CAN-Sentinel",
+      "reason": "0 stars, created days ago; unproven CAN IDS student project.",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://github.com/asaptf/swift-os",
+      "reason": "Embedded Swift OS; general OS project, not security-specific.",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://github.com/mongodb/kingfisher",
+      "reason": "General secret-detection CLI; not embedded-security specific.",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://github.com/codeandsolder/ghidra-wwan-modem-tools",
+      "reason": "1 star, brand-new Ghidra extension for modem firmware; unproven.",
+      "date": "2026-12-07"
     }
   ]
 }
