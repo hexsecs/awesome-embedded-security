@@ -1529,6 +1529,71 @@
       "url": "https://github.com/codeandsolder/ghidra-wwan-modem-tools",
       "reason": "1 star, brand-new Ghidra extension for modem firmware; unproven.",
       "date": "2026-12-07"
+    },
+    {
+      "url": "https://github.com/isneoz1/revelix",
+      "reason": "General-purpose AI reverse-engineering platform; firmware is one target among many, not embedded-specific.",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://github.com/not-jestero/SPEak-to-me",
+      "reason": "Single-target side-channel research write-up on the Cell SPE ROM; not a reusable tool.",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://github.com/Aubrey3281/90hx-vfi",
+      "reason": "Single-device (Manli CMP 90HX) voltage fault-injection research, unlock unachieved; not reusable tooling.",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://github.com/SigRift/SigRift",
+      "reason": "Brand-new RF intrusion detection system, 7 stars, no adoption yet; reconsider if it gains traction.",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://github.com/althany/Hardware-Hacking-SPI-BIOS-Unlock",
+      "reason": "Single-device (HP ProBook 440 G6) SPI flash write-up; not reusable tooling.",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://github.com/LinkON809/Merolith",
+      "reason": "New portable hardware-hacking platform, 2 stars, no adoption yet.",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://github.com/marchello859/DevDeck",
+      "reason": "Design-stage handheld multitool, 1 star, no adoption yet.",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://github.com/st1ng/HMIEmu",
+      "reason": "BMW-specific instrument-cluster firmware emulation, 6 stars, no adoption yet.",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://github.com/MehaanM/Operation-Phantom32",
+      "reason": "Unproven 1-star ESP32 security toolkit, no adoption yet.",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://github.com/shrijeetdev/iot-security-handbook",
+      "reason": "Unproven 1-star IoT security handbook, no adoption yet.",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://github.com/ChalReNoob123/Automated-Firmware-security",
+      "reason": "Unproven 1-star automated firmware security project, no adoption yet.",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://github.com/PrajwalMhetre/Secure-Boot-Signed-OTA-Firmware-Update",
+      "reason": "Educational STM32 secure-boot/OTA demo, not reusable tooling.",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://github.com/opsilux/pqscan",
+      "reason": "Same project as the already-listed pqscan (VYefimenko/pqscan); duplicate.",
+      "date": "2026-12-08"
     }
   ]
 }
