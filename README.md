@@ -274,6 +274,7 @@ Topics covered include firmware extraction and fuzzing, secure boot and root of 
 
 ### Baseband Security
 
+* [BaseTrace](https://github.com/seemoo-lab/BaseTrace) - Framework of Wireshark dissectors, a QMI packet injector, and a Binary Ninja loader for researching the interface between an iPhone's application processor and its Qualcomm, Intel, or Apple baseband.
 * [CellGuard](https://github.com/seemoo-lab/CellGuard) - iOS app that observes baseband packets and flags behaviour suggesting a rogue base station.
 * [DiagNG](https://github.com/P1sec/DiagNG) - Successor to QCSuper: captures raw 2G to 5G radio frames from Qualcomm basebands over the Diag protocol, with a GUI and CLI producing PCAPs for analysis in Wireshark.
 * [FirmWire](https://github.com/FirmWire/FirmWire) - Full-system emulation platform for Samsung (Shannon) and MediaTek cellular baseband firmware with AFL++ fuzzing integration, a task-injection ModKit, and dynamic debugging support. Found 7 pre-authentication memory corruptions. NDSS 2022.
@@ -504,6 +505,7 @@ List of security lists.
     * [Awesome ICS/SCADA Writeups](https://github.com/neutrinoguy/awesome-ics-writeups) - Collection of ICS/SCADA security writeups: exploitation research, vendor blogs, talks, and CTF write-ups covering OT and IIoT.
 * Embedded
   * [Awesome Bluetooth Security](https://github.com/engn33r/awesome-bluetooth-security) - Bluetooth BR/EDR, LE, and Mesh security resources, including a vulnerability table, conference talks, and tools.
+  * [Awesome Side-Channel Attacks](https://github.com/phonchi/awesome-side-channel-attack) - Curated collection of side-channel attack resources spanning tutorials, leakage-assessment papers and datasets, conferences, and analysis tooling.
   * [Awesome UEFI Security](https://github.com/river-li/awesome-uefi-security) - Curated collection of UEFI security papers, tools, exploits, talks, and CTF challenges.
   * [Connected Things](https://github.com/V33RU/awesome-connected-things-sec) - Security resources for connected devices spanning IoT, automotive, medical, and SCADA, covering hardware, firmware, and radio tooling alongside research write-ups.
   * [Embedded and IoT Security](https://github.com/fkie-cad/awesome-embedded-and-iot-security) - Firmware analysis, emulation, and IoT security research, maintained by Fraunhofer FKIE.
