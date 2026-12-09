@@ -1594,6 +1594,106 @@
       "url": "https://github.com/opsilux/pqscan",
       "reason": "Same project as the already-listed pqscan (VYefimenko/pqscan); duplicate.",
       "date": "2026-12-08"
+    },
+    {
+      "url": "https://github.com/lololosys/awesome-baseband-research",
+      "reason": "Frozen since 2020; thin collection of pre-2020 baseband talks, superseded by the list's own Baseband section and Conference Talks.",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/petrsocha/sicak",
+      "reason": "Dormant since 2021 with 31 stars; side-channel toolkit superseded by maintained tools already listed (lascar, Jlsca, scared).",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/Micro-Digital/SecureSMX",
+      "reason": "Niche commercial RTOS requiring a paid IAR toolchain, with key tools shipped as closed binaries; not a de facto standard.",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/elitehomeznoida20-blip/dma-firmware-customization",
+      "reason": "PCIe DMA cheat-device guide for spoofing donor device IDs to evade anti-cheat detection, not embedded security research; star count inconsistent with zero forks and watchers.",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/Maxul/Awesome-SGX-Open-Source",
+      "reason": "Desktop/server Intel SGX focus, not embedded security.",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/R00T-Kim/SCOUT",
+      "reason": "Unproven firmware-to-exploit evidence engine, 14 stars, no adoption yet.",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/pasadoorian/fettle",
+      "reason": "General-purpose Linux system-maintenance and supply-chain tool, not embedded security.",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/infinition/Bjorn",
+      "reason": "General network scanning and offensive tooling on a Raspberry Pi, not embedded security.",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/richstokes/EvilPortal-M5Stack",
+      "reason": "Single-device evil-portal port for the M5Stack, 21 stars, no adoption yet.",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/brennoo/rtl51",
+      "reason": "Single-target emulator for Realtek RTL83XX switches, 6 stars, no adoption yet.",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/awkaplan/dm32uv-qemu",
+      "reason": "Single-device QEMU board model for one DMR radio, 4 stars, no adoption yet.",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/TA1EEI/ClassD-VHF-Transmitter-Web",
+      "reason": "Single TEMPEST proof-of-concept via a Class-D audio amplifier, 6 stars, no adoption yet.",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/Sepideh-Pouyanrad/SideChannelFinder",
+      "reason": "Single academic static-analysis project for MSP430 side channels, 1 star, no adoption yet.",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/omzz15/glitch-penguin",
+      "reason": "Introductory glitching board, 1 star, no adoption yet.",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/reflex-hs/hwntools",
+      "reason": "Brand-new hardware pwntools clone, 5 stars, no adoption yet.",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/TakMashhido/SecTrustKey",
+      "reason": "Brand-new FIDO2 security-key firmware for one dev board, 14 stars, no adoption yet.",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/TilakChitagi/STM32_CAN_Bootloader",
+      "reason": "Student secure-bootloader demo, 3 stars, unproven.",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/Leekin2/AX9000-China-Dev",
+      "reason": "Single-device router flash tool, not a reusable security resource.",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/Sakni-Anfel/secure-bootloader",
+      "reason": "Student secure-bootloader demo, 1 star, unproven.",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/hasseb/STM32F407_secure_boot",
+      "reason": "Student secure-bootloader demo, 1 star, unproven.",
+      "date": "2026-12-09"
     }
   ]
 }
