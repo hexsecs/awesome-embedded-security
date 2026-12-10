@@ -1694,6 +1694,16 @@
       "url": "https://github.com/hasseb/STM32F407_secure_boot",
       "reason": "Student secure-bootloader demo, 1 star, unproven.",
       "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/wanderdev0/OpenTagViewer",
+      "reason": "Consumer FindMy/AirTag tracker viewer for Android; not a security research tool.",
+      "date": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/finnmckenty/NTSCRT",
+      "reason": "VHS/CRT video glitch-effects app; 'glitch' is visual effects, not hardware fault injection.",
+      "date": "2026-12-10"
     }
   ]
 }
