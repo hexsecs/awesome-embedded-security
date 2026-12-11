@@ -30,11 +30,20 @@
     },
     {
       "pattern": "^https://trustedcomputinggroup\\.org/"
+    },
+    {
+      "pattern": "^https://csa-iot\\.org/"
+    },
+    {
+      "pattern": "^https://ectf\\.mitre\\.org/"
     }
   ],
   "aliveStatusCodes": [
     200,
     202,
     206
-  ]
+  ],
+  "retryOn429": true,
+  "retryCount": 3,
+  "fallbackRetryDelay": "15s"
 }
