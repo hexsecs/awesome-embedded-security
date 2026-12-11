@@ -303,6 +303,7 @@ Topics covered include firmware extraction and fuzzing, secure boot and root of 
 * [PANDA](https://github.com/panda-re/panda) - Platform for Architecture-Neutral Dynamic Analysis with record/replay functionality and LLVM IR translation for whole-system analysis.
 * [Qiling](https://github.com/qilingframework/qiling) - An advanced binary emulation framework supporting cross-platform OS-level emulation for Windows, Linux, Android, BSD, UEFI, and multiple architectures.
 * [Renode](https://renode.io/) - Open-source hardware simulation framework from Antmicro for functional testing and security analysis of embedded firmware without physical hardware.
+* [Styx Emulator](https://github.com/styx-emulator/styx-emulator) - Composable Rust emulation framework for building custom emulators for non-standard targets such as DSPs, coprocessors, and unusual SoCs, with LibAFL bug-finding plugins, a GDB server, and instrumentation for security research.
 * [Unicorn Engine](https://github.com/unicorn-engine/unicorn) - A lightweight multi-architecture CPU emulator framework providing pure CPU emulation for ARM, MIPS, x86, RISC-V, and more.
 
 ### MCU Firmware Fuzzing
@@ -388,6 +389,7 @@ Topics covered include firmware extraction and fuzzing, secure boot and root of 
 * [mfoc-hardnested](https://github.com/nfc-tools/mfoc-hardnested) - Fork of MFOC adding the hardnested attack, which recovers MIFARE Classic keys from cards with hardened PRNGs that the offline nested attack alone cannot break; works with libnfc-supported readers.
 * [MifareClassicTool](https://github.com/ikarus23/MifareClassicTool) - Android app for reading, writing, and analysing MIFARE Classic RFID tags.
 * [NFC_Apdu_Spy](https://github.com/Menrix/NFC_Apdu_Spy) - Flipper Zero app that emulates an ISO14443-4A tag and logs the APDUs exchanged with a reader, for reverse-engineering NFC device conversations.
+* [Virtual Smart Card Architecture](https://github.com/frankmorgner/vsmartcard) - Umbrella project for emulating smart cards and readers, including a PC/SC relay, USB CCID emulator, remote reader, and Android smart-card emulator for APDU-level research.
 
 ### RF Tools (Non-SDR)
 
@@ -463,6 +465,7 @@ Topics covered include firmware extraction and fuzzing, secure boot and root of 
 * [Hardware in the loop: Reverse engineering a VR headset link](https://youtu.be/O41eGitRlek) - Ekoparty 2026 talk by Matias Sebastian Soler: reversing a proprietary 2.4 GHz TDMA protocol with ECDH pairing between a VR headset and its controller, using six nRF52 boards, firmware extraction via glitching, and LLM-assisted analysis validated against real hardware.
 * [Mobilized Immobilizer – Bypassing Motorcycle Security](https://youtu.be/5AIbVJ2FdVI) - Hardwear.io USA 2026 talk by Scott Sheahan: reverse engineering a 2025 Indian Scout Bobber's electronic security architecture and bypassing its immobilizer to start the bike without a key, via CAN bus analysis and protocol exploitation.
 * [Pedal to the Bare Metal: Rehosting and Fuzzing the Tesla Wall Connector to Start a Worm](https://i.blackhat.com/BH-USA-26/Presentations/US-26-Scharnowski-Pedal_to_the_Bare_Metal.pdf) - Black Hat USA 2026 talk by Tobias Scharnowski and Kristian Covic: rehosting and fuzzing the bare-metal FreeRTOS firmware of the Tesla Universal Wall Connector, finding a signature-verification integer bug that enables a wormable exploit chain across EV chargers.
+* [Pwning Electric Motorcycles](https://youtu.be/-bNgspi0jgI) - BSides Seattle 2026 talk by Persephone Karnstein and Mitchell Marasch: extracting hardcoded firmware-signing salts and app credentials to flash malicious firmware over Bluetooth and CAN, taking full control of an electric motorcycle's main bike board.
 * [Reverse Engineering a Ledger Nano X Hardware Implant](https://youtu.be/WNpW52x-EWY) - Hardwear.io USA 2026 talk by Joe Grand: reverse engineering a real hardware implant found inside a secondhand Ledger Nano X, covering decapsulation, firmware extraction, and RF analysis of a supply-chain attack on a cryptocurrency wallet.
 * [Security Analysis of Bluetooth Channel Sounding: Protocol and Implementations](https://youtu.be/0Qjo3jxokd4) - Hardwear.io USA 2026 talk by Sultan Qasim Khan: security analysis of Bluetooth 6.0 Channel Sounding, covering distance manipulation attacks, Early-Detect Late-Commit and multipath exploits, and vendor implementation resilience.
 * [Supercharging the PicoEMP with Surplus High-Voltage Supplies](https://youtu.be/HpLNbTx07ZM) - Hardwear.io USA 2026 talk by Hash Salehi: boosting the open-source PicoEMP electromagnetic fault injection tool with surplus high-voltage supplies for stronger EMFI pulses.
