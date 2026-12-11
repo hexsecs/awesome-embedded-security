@@ -1704,6 +1704,56 @@
       "url": "https://github.com/finnmckenty/NTSCRT",
       "reason": "VHS/CRT video glitch-effects app; 'glitch' is visual effects, not hardware fault injection.",
       "date": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/s-b-repo/rustsploit",
+      "reason": "General pentest framework overlapping listed Metasploit/EXPLIoT; broad web/Kubernetes scope, 67 stars, not embedded-specific.",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://github.com/Last-emo-boy/rikune",
+      "reason": "General cross-platform reverse-engineering/binary-analysis engine, not embedded-specific.",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://github.com/EncidXVII/claude-reverse-engineering-skill",
+      "reason": "General AI-agent reverse-engineering skill, not embedded-specific.",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://github.com/sebastianspicker/tiz0wn",
+      "reason": "Single-vendor Samsung Tizen TV research repo, 35 stars, no reusable tooling yet.",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://github.com/abbguslof/philips-titanos-tools",
+      "reason": "Single-model Philips Titan OS TV jailbreak toolkit, not a reusable security resource.",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://github.com/The-POOM/the_poom",
+      "reason": "ESP32 wireless multitool overlapping listed GhostESP/ESP32 Bit Pirate; no license stated.",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://github.com/membrowse/membrowse-action",
+      "reason": "Firmware binary-size/memory tracking for CI, not a security tool.",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://github.com/hypery11/awesome-flipper-one",
+      "reason": "Single-device Flipper One link list; Flipper tooling already covered by listed entries.",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://github.com/nnonickreal/openqore",
+      "reason": "Single-product headphone unlock project, not a reusable security resource.",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://github.com/o-gs/dji-firmware-tools",
+      "reason": "Single-vendor DJI firmware handling tools, not security research tooling.",
+      "date": "2026-12-11"
     }
   ]
 }
