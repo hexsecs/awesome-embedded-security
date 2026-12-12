@@ -1754,6 +1754,36 @@
       "url": "https://github.com/o-gs/dji-firmware-tools",
       "reason": "Single-vendor DJI firmware handling tools, not security research tooling.",
       "date": "2026-12-11"
+    },
+    {
+      "url": "https://github.com/Hiktron/Hizmos",
+      "reason": "ESP32-S3 pentest multitool overlapping listed GhostESP/ESP32 Bit Pirate-class entries; no clear differentiation.",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://github.com/phdussud/pico-dirtyJtag",
+      "reason": "RP2040 DirtyJTAG port overlapping listed DirtyJTAG; near-duplicate probe firmware.",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://github.com/BLESPloit/esp32-firmware",
+      "reason": "ESP32 BLE multitool firmware overlapping listed BLE tooling; 34 stars, app-dependent.",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://github.com/FirmReBugger/FirmReBugger",
+      "reason": "Monolithic-firmware fuzzer benchmark, 15 stars and no license stated; unproven.",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://github.com/Geeoon/Fault-Injection-Finder",
+      "reason": "Fault-injection automation project, 14 stars; unproven against listed FI platforms.",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://github.com/cskwork/scopeweaver",
+      "reason": "General multi-agent security console; 'embedded' is its Next.js stack, not embedded systems.",
+      "date": "2026-12-12"
     }
   ]
 }
