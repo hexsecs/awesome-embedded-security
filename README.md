@@ -152,6 +152,7 @@ Topics covered include firmware extraction and fuzzing, secure boot and root of 
 * [libFuzzer](https://llvm.org/docs/LibFuzzer.html) - In-process, coverage-guided, evolutionary fuzzing engine integrated with LLVM.
 * [Peach](https://gitlab.com/peachtech/peach-fuzzer-community) 💰 - A smart fuzzer supporting both generation-based and mutation-based fuzzing via Peach Pit definitions. Community edition is source-available; full product is commercial.
 * [Revizor](https://github.com/microsoft/side-channel-fuzzer) - Model-based relational fuzzer from Microsoft that runs random programs on real x86 CPUs and checks hardware execution traces against speculation contracts to surface Spectre-class side-channel leaks.
+* [TSFFS](https://github.com/intel/tsffs) - Snapshotting, coverage-guided fuzzer from Intel built on the SIMICS full-system simulator, targeting UEFI, BIOS, bootloaders, kernel modules, and device firmware with deterministic replay and crash triage.
 
 ### Language Specific Decompilers
 
@@ -178,6 +179,7 @@ Topics covered include firmware extraction and fuzzing, secure boot and root of 
 * [Metasploit](https://github.com/rapid7/metasploit-framework) - Open source penetration testing framework (BSD licensed) maintained by Rapid7, with modules for exploiting vulnerabilities, scanning, and post-exploitation across embedded Linux and IoT targets.
 * [onepct](https://github.com/evanslify/onepct) - Tooling for LLM-assisted vulnerability discovery in IoT and embedded firmware, open-sourced from a Black Hat USA talk: capability graphs that synthesize findings into attack chains, reseeding of findings across context compactions, and schema-validated subagent contracts.
 * [OOBscan](https://github.com/runZeroInc/oobscan) - Scanner for out-of-band management devices (BMCs, IP-KVMs, PDUs) that audits IPMI exposure and reproduces the findings of the Black Hat USA 2026 "Lights Out" BMC research.
+* [Pulsar](https://github.com/exein-io/pulsar) - Runtime security monitoring for Linux IoT and edge devices using eBPF probes and a modular rules engine to flag suspicious process, file, and network activity.
 * [Treasure Map](https://github.com/JoeyZzZzZz/treasure-map) - Static analysis that maps dangerous call sites across an unpacked firmware image and serves the findings over MCP for AI agents, with function-level patch diffing between versions.
 
 ### Firmware Taint Analysis
@@ -217,6 +219,7 @@ Topics covered include firmware extraction and fuzzing, secure boot and root of 
 * [Keylime](https://keylime.dev/) - Open source TPM-based remote attestation for cloud and edge.
 * [OpenSK](https://github.com/google/OpenSK) - Open-source FIDO2 security key firmware in Rust for embedded targets, implementing the U2F and FIDO2 authenticator standards.
 * [OpenTitan](https://opentitan.org/) - Open-source silicon root of trust project with security-certified hardware designs and commercial-grade IP blocks.
+* [Pico HSM](https://github.com/polhenarejos/pico-hsm) - Open-source firmware turning a Raspberry Pi Pico or ESP32-S3 into a PKCS#11 hardware security module with on-device key generation, encrypted key storage, and PIN authorization.
 * [swtpm](https://github.com/stefanberger/swtpm) - Libtpms-based software TPM emulator giving each QEMU/libvirt guest its own virtual TPM (1.2 or 2.0), with socket, character device, and CUSE front-ends plus EK and platform certificate tooling.
 * [TPM 2.0 Reference Implementation](https://trustedcomputinggroup.org/resource-library/) - TPM 2.0 specification and reference software from the TCG.
 * [tpm2-algtest](https://github.com/crocs-muni/tpm2-algtest) - Tests real TPM 2.0 chips for RNG output quality, key generation timing, algorithm support, and implementation fingerprints across 80+ firmware revisions from 6 vendors. From CRoCS (discoverers of ROCA). CHES 2024.
@@ -362,6 +365,7 @@ Topics covered include firmware extraction and fuzzing, secure boot and root of 
 * [rainbow](https://github.com/Ledger-Donjon/rainbow) - Unicorn-based simulator from Ledger's Donjon team for tracing embedded binaries to evaluate side-channel leakage and fault injection resistance without physical hardware; pairs with lascar for the analysis step.
 * [SCAAML](https://github.com/google/scaaml) - Deep-learning side-channel framework from Google built on TensorFlow, shipping the GPAM attack models and the AES and ECC trace datasets behind its published key-recovery results.
 * [SCALE](https://github.com/danpage/scale) - Side-Channel Attack Lab Exercises providing educational material for learning power analysis attacks with low-cost hardware.
+* [SCALib](https://github.com/simple-crypto/SCALib) - Python library for side-channel security evaluation with state-of-the-art leakage assessment and key-recovery algorithms, built for performance on large trace sets.
 * [scared](https://github.com/eshard/scared) - Industrial-grade side-channel analysis framework from eShard with best-in-class trace processing performance; supports CPA, DPA, TVLA/NICV leakage assessment, and very large trace datasets.
 * [screaming_channels](https://github.com/eurecom-s3/screaming_channels) - Attack toolkit and research artifacts for radio side-channels in mixed-signal chips, where leakage from the CPU core is unintentionally mixed onto the device's own radio transmissions and recovered at a distance.
 
@@ -460,6 +464,7 @@ Topics covered include firmware extraction and fuzzing, secure boot and root of 
 
 ### Conference Talks
 
+* [Behemoth: Hunting UEFI Firmware Vulnerabilities Fast](https://hardwear.io/talks/behemoth-hunting-uefi-firmware-vulnerabilities-across-the-boot-chain/) - Hardwear.io Netherlands 2026 talk by Alejandro Vázquez Vázquez: a Ghidra-based framework that applies EDK2 type information to stripped UEFI binaries and hunts dangerous patterns across DXE drivers, demonstrated against commercial firmware.
 * [Breaking the Root of Trust: Practical Side-Channel Key Extraction from a TPM](https://youtu.be/hk-Yyuh4cM8) - Hardwear.io USA 2026 talk by Roman Korkikian: power side-channel extraction of ECDH private keys from a commercial TPM using a roughly $2,000 measurement setup, plus SPI bus sniffing of vault keys and PCR values.
 * [BREAKMEIFYOUCAN!: Exploiting Keyspace Reduction and Relay Attacks in 3DES and AES-Protected NFC Technologies](https://youtu.be/KtDusaUZw5o) - Hardwear.io USA 2026 talk by Nathan Nye and Philippe Teuwen: relay attacks, partial key overwrites, and EEPROM tearing cut the 3DES keyspace of MIFARE Ultralight C tags from 2^112 to 2^28, with similar weaknesses in Ultralight AES and NTAG DNA tags.
 * [Confusing CNNs on NPUs with LLMs using FI; or, How Much AI Can We Fit?](https://youtu.be/AHzcj1Zbsjo) - Hardwear.io USA 2026 talk by Jasper van Woudenberg and Rajesh Velegalati: fault injection against neural processing units running convolutional neural networks, plus LLM agents that automate and optimize fault-injection campaigns.
