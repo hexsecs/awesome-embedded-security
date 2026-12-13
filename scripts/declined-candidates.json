@@ -1784,6 +1784,36 @@
       "url": "https://github.com/cskwork/scopeweaver",
       "reason": "General multi-agent security console; 'embedded' is its Next.js stack, not embedded systems.",
       "date": "2026-12-12"
+    },
+    {
+      "url": "https://github.com/nocompiler-dev/h5i",
+      "reason": "Lean 4 formal-verification web/embedded framework; topic-tagged firmware-security but not an embedded security tool.",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://github.com/dotnet/dev-proxy",
+      "reason": "API chaos/fault-injection proxy for web services; not embedded fault injection.",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://github.com/chaos-mesh/chaosd",
+      "reason": "Chaos-engineering toolkit; fault-injection topic is cloud resilience, not hardware FI.",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://github.com/gunnargrosch/failure-lambda",
+      "reason": "AWS Lambda fault injection; cloud chaos tooling, not embedded.",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://github.com/s7kez/z-proxy",
+      "reason": "HTTP fault-injection/fuzzing proxy for localhost services; not embedded.",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://github.com/ZX41R/awesome-reverse-engineering-and-malware-analysis",
+      "reason": "General RE/malware list overlapping listed Awesome lists; not embedded-specific.",
+      "date": "2026-12-13"
     }
   ]
 }
