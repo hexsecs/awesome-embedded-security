@@ -1814,6 +1814,21 @@
       "url": "https://github.com/ZX41R/awesome-reverse-engineering-and-malware-analysis",
       "reason": "General RE/malware list overlapping listed Awesome lists; not embedded-specific.",
       "date": "2026-12-13"
+    },
+    {
+      "url": "https://github.com/decryptofy/scarr",
+      "reason": "Experimental SCA framework (86 stars) overlapping listed lascar, SCALib and scared; limited algorithms so far.",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/embetrix/meta-labautomation",
+      "reason": "Yocto lab-automation layer (flashing, power control, CI); embedded test infrastructure, not a security tool.",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/comsec-group/phoenix",
+      "reason": "Rowhammer-on-DDR5 paper artifacts; desktop/server memory attack, not embedded-specific.",
+      "date": "2026-12-14"
     }
   ]
 }
