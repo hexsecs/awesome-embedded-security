@@ -225,6 +225,7 @@ Topics covered include firmware extraction and fuzzing, secure boot and root of 
 * [swtpm](https://github.com/stefanberger/swtpm) - Libtpms-based software TPM emulator giving each QEMU/libvirt guest its own virtual TPM (1.2 or 2.0), with socket, character device, and CUSE front-ends plus EK and platform certificate tooling.
 * [TPM 2.0 Reference Implementation](https://trustedcomputinggroup.org/resource-library/) - TPM 2.0 specification and reference software from the TCG.
 * [tpm2-algtest](https://github.com/crocs-muni/tpm2-algtest) - Tests real TPM 2.0 chips for RNG output quality, key generation timing, algorithm support, and implementation fingerprints across 80+ firmware revisions from 6 vendors. From CRoCS (discoverers of ROCA). CHES 2024.
+* [tpm2-pkcs11](https://github.com/tpm2-software/tpm2-pkcs11) - PKCS#11 interface that exposes a TPM 2.0 device as a cryptographic token, usable by SSH, EAP-TLS, and other PKCS#11 consumers.
 * [tpm2-tools](https://github.com/tpm2-software/tpm2-tools) - Command-line tools for TPM 2.0 devices built on the tpm2-tss stack, covering provisioning, key management, PCR quoting, and attestation workflows.
 * [tpm2-tss](https://github.com/tpm2-software/tpm2-tss) - Reference implementation of the TCG TPM2 Software Stack (TSS2), providing the APIs for key management and attestation.
 * [TPMGenie](https://github.com/nccgroup/TPMGenie) - I2C bus interposer for discrete TPMs that intercepts and modifies TPM traffic for vulnerability research.
@@ -407,6 +408,7 @@ Topics covered include firmware extraction and fuzzing, secure boot and root of 
 * [CatSniffer](https://github.com/ElectronicCats/CatSniffer) - Open-hardware USB stick pairing a TI CC1352P7 and a Semtech SX1262 behind an RP2040 for sniffing, communicating with, and attacking Zigbee, Thread, BLE, LoRa, and Sub-1 GHz IoT devices, with Wireshark extcap integration and official support in NCC Group's Sniffle.
 * [ChameleonUltra](https://github.com/RfidResearchGroup/ChameleonUltra) - Pocket friendly powerful LF and HF emulation & manipulation tool which is based on the open-source project ChameleonMini.
 * [cyber-controller](https://github.com/LxveAce/cyber-controller) - Dashboard for flashing, controlling, and coordinating ESP32 security firmware (Marauder, Bruce, GhostESP), Flipper Zero, and Raspberry Pi hardware from one place.
+* [ESP32-DIV](https://github.com/cifertech/ESP32-DIV) - Open-source ESP32-S3 handheld wireless toolkit covering Wi-Fi, BLE, 2.4 GHz, Sub-GHz, IR, and RFID/NFC analysis and testing from a touchscreen UI.
 * [Flipper Zero](https://docs.flipper.net/) - Portable multi-tool for pentesters and geeks in a toy-like body. It loves hacking digital stuff, such as radio protocols, access control systems, hardware and more.
 * [Minino](https://github.com/ElectronicCats/Minino) - Open-hardware ESP32-C6 board for sniffing, communicating with, and attacking BLE, Zigbee, Thread, and Wi-Fi IoT devices.
 * [PIrateRF](https://github.com/psyb0t/piraterf) - Raspberry Pi Zero W RF signal generator with 12 transmission modes and raw IQ sample replay, controlled from a browser and built on rpitx.
