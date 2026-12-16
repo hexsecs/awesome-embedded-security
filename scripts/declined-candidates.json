@@ -1829,6 +1829,41 @@
       "url": "https://github.com/comsec-group/phoenix",
       "reason": "Rowhammer-on-DDR5 paper artifacts; desktop/server memory attack, not embedded-specific.",
       "date": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/riscv-non-isa/riscv-ap-tee",
+      "reason": "RISC-V AP-TEE CoVE confidential-VM specification work area; application-processor confidential computing, not an embedded security tool.",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/google/go-tpm-tools",
+      "reason": "Go high-level TPM API overlapping listed tpm2-tools/tpm2-tss; oriented to cloud attestation rather than embedded use.",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/noahbliss/mortar",
+      "reason": "Linux desktop physical-security framework (disk encryption/TPM bricks); not embedded-specific.",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/ds-kimi/keytremor",
+      "reason": "MacBook accelerometer keystroke side-channel research; desktop platform, not embedded.",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/dslsdzc/rev-skills",
+      "reason": "General reverse-engineering AI skill pack spanning malware, mobile and CTF; not an embedded security tool.",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/bpradipt/awesome-confidential-computing",
+      "reason": "Confidential-computing list centred on cloud TEEs (TDX/SGX/SEV-SNP/CCA); not embedded-specific.",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/BrightRaider/universal-gpu-unlock",
+      "reason": "UEFI pre-boot unlocker for desktop NVIDIA GPUs; performance mod, not an embedded security resource.",
+      "date": "2026-12-16"
     }
   ]
 }
