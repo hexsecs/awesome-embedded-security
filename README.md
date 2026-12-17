@@ -204,6 +204,7 @@ Topics covered include firmware extraction and fuzzing, secure boot and root of 
 
 * [ACE-RISCV](https://github.com/IBM/ACE-RISCV) - VM-based trusted execution environment for embedded RISC-V systems with a formally verified security monitor.
 * [AMD SEV](https://developer.amd.com/sev/) - Secure Encrypted Virtualization for encrypting VM memory with AMD-V hardware assistance.
+* [Bao](https://github.com/bao-project/bao-hypervisor) - Lightweight static partitioning hypervisor for mixed-criticality embedded systems, statically assigning memory, I/O, and CPUs to guests for strong isolation with a minimal trusted computing base; supports Arm, RISC-V, RH850, and TriCore.
 * [Intel SGX SDK](https://github.com/intel/confidential-computing.sgx) - Open-source Linux SDK and Platform Software for Intel Software Guard Extensions, providing the build/install toolchain for developing and deploying hardware-based memory enclave applications.
 * [mTower](https://github.com/Samsung/mTower) - Trusted execution environment for Cortex-M and RISC-V microcontrollers with GlobalPlatform APIs, designed for size-constrained IoT devices.
 * [OP-TEE](https://optee.readthedocs.io/) - Open Source Trusted Execution Environment providing isolation for secure world execution on ARM TrustZone processors.
@@ -229,6 +230,7 @@ Topics covered include firmware extraction and fuzzing, secure boot and root of 
 * [tpm2-tools](https://github.com/tpm2-software/tpm2-tools) - Command-line tools for TPM 2.0 devices built on the tpm2-tss stack, covering provisioning, key management, PCR quoting, and attestation workflows.
 * [tpm2-tss](https://github.com/tpm2-software/tpm2-tss) - Reference implementation of the TCG TPM2 Software Stack (TSS2), providing the APIs for key management and attestation.
 * [TPMGenie](https://github.com/nccgroup/TPMGenie) - I2C bus interposer for discrete TPMs that intercepts and modifies TPM traffic for vulnerability research.
+* [Trussed](https://github.com/trussed-dev/trussed) - Rust framework for building modern cryptographic firmware, an initiative of SoloKeys in collaboration with Nitrokey; actively developed, with APIs still unstable.
 * [wolfTPM](https://github.com/wolfSSL/wolfTPM) - Portable TPM 2.0 library designed for embedded use, supporting SPI and I2C TPMs plus a firmware TPM option.
 
 ### OTA Update Security
@@ -366,6 +368,7 @@ Topics covered include firmware extraction and fuzzing, secure boot and root of 
 * [Daredevil](https://github.com/SideChannelMarvels/Daredevil) - Multi-core correlation power analysis tool supporting higher-order attacks, part of the SideChannelMarvels toolset.
 * [Jlsca](https://github.com/Keysight/Jlsca) - Side-channel analysis toolkit in Julia, geared toward correlation and linear regression attacks over large trace sets.
 * [lascar](https://github.com/Ledger-Donjon/lascar) - Fast Python SCA library from Ledger's hardware wallet security team supporting CPA, DPA, MIA, template attacks, and ML-based attacks with lazy loading for large trace datasets.
+* [PROLEAD](https://github.com/ChairImpSec/PROLEAD) - Probing-based leakage detection for hardware and software implementations, evaluating side-channel resistance in the probing model; includes FIESTA for statistical fault-injection evaluation. TCHES 2022/2023.
 * [pyecsca](https://github.com/J08nY/pyecsca) - Side-channel analysis and reverse engineering toolkit aimed specifically at elliptic curve implementations, where the other tools here are oriented toward AES.
 * [rainbow](https://github.com/Ledger-Donjon/rainbow) - Unicorn-based simulator from Ledger's Donjon team for tracing embedded binaries to evaluate side-channel leakage and fault injection resistance without physical hardware; pairs with lascar for the analysis step.
 * [SCAAML](https://github.com/google/scaaml) - Deep-learning side-channel framework from Google built on TensorFlow, shipping the GPAM attack models and the AES and ECC trace datasets behind its published key-recovery results.
