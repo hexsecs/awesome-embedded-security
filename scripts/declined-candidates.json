@@ -1864,6 +1864,41 @@
       "url": "https://github.com/BrightRaider/universal-gpu-unlock",
       "reason": "UEFI pre-boot unlocker for desktop NVIDIA GPUs; performance mod, not an embedded security resource.",
       "date": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/f3nter/HardBreak",
+      "reason": "Hardware-hacking wiki overlapping listed HardwareAllTheThings; no license.",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://github.com/Anime4000/RTL960x",
+      "reason": "Single device-family xPON ONT hacking/customization guide, not a general embedded security tool.",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://github.com/OWASP/DevSecOpsGuideline",
+      "reason": "General DevSecOps pipeline guidance; 'embedding' keyword match, not embedded systems.",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://github.com/google/go-attestation",
+      "reason": "TPM attestation library overlapping listed tpm2 stack and Keylime; oriented to cloud attestation.",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://github.com/lf-edge/eve",
+      "reason": "Edge virtualization OS/infrastructure, not an embedded security tool.",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://github.com/newaetech/chipwhisperer-jupyter",
+      "reason": "Tutorial notebooks companion to listed ChipWhisperer; near-overlap rather than a distinct resource.",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://github.com/veraison/services",
+      "reason": "Attestation verification services centred on CCA/SEV-SNP confidential computing; overlaps listed Keylime.",
+      "date": "2026-12-17"
     }
   ]
 }
