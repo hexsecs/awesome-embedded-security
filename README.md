@@ -261,6 +261,7 @@ Validated in CI (markdown lint, awesome-lint, duplicate and ordering checks). A 
 * [wolfMQTT](https://www.wolfssl.com/products/wolfmqtt/) - MQTT client library with TLS support optimized for embedded systems.
 * [wolfSSH](https://github.com/wolfSSL/wolfssh) - Small, fast, portable SSH library with SCP and SFTP support, built for embedded and RTOS targets.
 * [wolfSSL](https://github.com/wolfSSL/wolfssl) - Small, fast, portable TLS implementation for embedded and RTOS targets, with support for TLS 1.3 and DTLS 1.3.
+* [PQMesh](https://github.com/nazeeh111/PQMesh) - Experimental mutually authenticated post-quantum DTLS 1.3 endpoints and reproducible sleepy-link experiments for Thread, in JavaScript and Python.
 
 ### Bluetooth and BLE Security
 
