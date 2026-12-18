@@ -1899,6 +1899,46 @@
       "url": "https://github.com/veraison/services",
       "reason": "Attestation verification services centred on CCA/SEV-SNP confidential computing; overlaps listed Keylime.",
       "date": "2026-12-17"
+    },
+    {
+      "url": "https://github.com/7h30th3r0n3/Raspyjack",
+      "reason": "Offensive network toolkit for Raspberry Pi; network pentesting rather than embedded security research.",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/Isonimus/adversary",
+      "reason": "Young ESP32 wireless pentesting firmware overlapping listed Bruce, ESP32 Marauder, and ESP32-DIV.",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/PolarPatch/BlueWatch",
+      "reason": "Passive Bluetooth neighbourhood monitor for home awareness; monitoring product, not a security research tool.",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/NXP/plug-and-trust",
+      "reason": "Vendor integration middleware for the single SE050 secure element; a product SDK rather than a security resource.",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/drduh/YubiKey-Guide",
+      "reason": "Desktop GnuPG/SSH user guide for YubiKey; not embedded-specific.",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/crocs-muni/javacard-curated-list",
+      "reason": "Catalogue of Java Card applets; general applet list overlapping the listed JCAlgTest/OpenSC smart-card entries.",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/Clifford-Swartz/peripheral-pretender",
+      "reason": "Renode digital twin of dev boards for general embedded development; fault injection is a feature, not the purpose.",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/Lularible/hsm-book",
+      "reason": "Small unlicensed HSM book project; too immature and unclearly licensed to list as a training resource.",
+      "date": "2026-12-18"
     }
   ]
 }
