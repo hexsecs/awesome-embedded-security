@@ -6,6 +6,8 @@ A curated list of embedded security tools, resources, and training for firmware 
 
 Topics covered include firmware extraction and fuzzing, secure boot and root of trust, side-channel analysis, fault injection, JTAG/SWD debugging, RTOS and TEE security, Bluetooth/BLE, Zigbee, and other wireless protocol security, and software-defined radio (SDR).
 
+Maintained daily and validated in CI (markdown lint, awesome-lint, duplicate and ordering checks). A browsable knowledge base grown from this list lives at [hexsecs.github.io/awesome-kb](https://hexsecs.github.io/awesome-kb/embedded-security/).
+
 **Legend:** 💰 commercial or closed-source · 🗄️ archived by its maintainers
 
 ## Contents
