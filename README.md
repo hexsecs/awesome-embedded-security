@@ -61,6 +61,7 @@ Topics covered include firmware extraction and fuzzing, secure boot and root of 
 * [CERT UEFI Parser](https://github.com/cmu-sei/cert-uefi-parser) - Python tool for inspecting UEFI firmware ROM images and installers, recovering module, phase, protocol, and dependency structure for vulnerability research.
 * [checksec](https://github.com/slimm609/checksec) - Go tool reporting binary hardening flags (NX, PIE, RELRO, stack canary, FORTIFY_SOURCE) on ELF executables extracted from firmware, with JSON and XML output and kernel config auditing; rewritten from the original shell script.
 * [cwe_checker](https://github.com/fkie-cad/cwe_checker) - Binary analysis tool that checks ELF binaries for violations of Common Weakness Enumerations (CWEs) using abstract interpretation, with cross-architecture support.
+* [epk2extract](https://github.com/openlgtv/epk2extract) - Firmware extraction tool for LG, Hisense, Sharp, Philips/TPV, Thomson, and similar smart TVs and embedded devices.
 * [Firmware Archaeology Toolset](https://github.com/NozomiNetworks/firmware-archaeology-toolset) - Stateful CLI for finding, retrieving, and analyzing firmware artifacts across vendor sites, web archives, code forges, and registries; presented at DEF CON 2026 IoT Village.
 * [FLARE-FLOSS](https://github.com/mandiant/flare-floss) - FLARE Obfuscated String Solver that automatically extracts obfuscated, encoded, and stack strings from binaries for rapid firmware triage.
 * [Kaitai Struct](https://kaitai.io/) - Declarative language used to describe various binary data structures, laid out in files or in memory: i.e. binary file formats, network stream packet formats, etc.
@@ -230,6 +231,7 @@ Topics covered include firmware extraction and fuzzing, secure boot and root of 
 * [tpm2-tools](https://github.com/tpm2-software/tpm2-tools) - Command-line tools for TPM 2.0 devices built on the tpm2-tss stack, covering provisioning, key management, PCR quoting, and attestation workflows.
 * [tpm2-tss](https://github.com/tpm2-software/tpm2-tss) - Reference implementation of the TCG TPM2 Software Stack (TSS2), providing the APIs for key management and attestation.
 * [TPMGenie](https://github.com/nccgroup/TPMGenie) - I2C bus interposer for discrete TPMs that intercepts and modifies TPM traffic for vulnerability research.
+* [TROPIC01](https://github.com/tropicsquare/tropic01) - Auditable secure element from Tropic Square built on a RISC-V core and SPECT cryptographic coprocessor, with hardware RTL, application firmware, and security architecture open for review.
 * [Trussed](https://github.com/trussed-dev/trussed) - Rust framework for building modern cryptographic firmware, an initiative of SoloKeys in collaboration with Nitrokey; actively developed, with APIs still unstable.
 * [wolfTPM](https://github.com/wolfSSL/wolfTPM) - Portable TPM 2.0 library designed for embedded use, supporting SPI and I2C TPMs plus a firmware TPM option.
 
@@ -396,12 +398,15 @@ Topics covered include firmware extraction and fuzzing, secure boot and root of 
 ### NFC and RFID
 
 * [BomberCat](https://github.com/ElectronicCats/BomberCat) - Open-hardware RP2040 board with an NXP PN7150 NFC controller and an ESP32 co-processor that reads, emulates, and relays NFC cards (including NFCGate relays over Wi-Fi) and replays magnetic-stripe tracks, for authorized audits of contactless readers and payment terminals.
+* [JCAlgTest](https://github.com/crocs-muni/JCAlgTest) - Automated testing of Java Card API algorithm support and performance on real smart cards from CRoCS, with published results for more than 100 cards.
+* [liblogicalaccess](https://github.com/liblogicalaccess/liblogicalaccess) - C++ library for RFID and NFC readers across PC/SC, ISO-compliant, and proprietary hardware on Windows, Linux, macOS, and Android.
 * [libnfc](https://github.com/nfc-tools/libnfc) - Platform-independent NFC library covering ISO14443-A/B, FeliCa, and MIFARE, and the foundation most other NFC tooling builds on.
 * [MFCUK](https://github.com/nfc-tools/mfcuk) - Implementation of the Dark Side attack, recovering a first MIFARE Classic key when none is known.
 * [MFOC](https://github.com/nfc-tools/mfoc) - Nested attack that recovers the remaining MIFARE Classic sector keys once one key is known; pairs with MFCUK.
 * [mfoc-hardnested](https://github.com/nfc-tools/mfoc-hardnested) - Fork of MFOC adding the hardnested attack, which recovers MIFARE Classic keys from cards with hardened PRNGs that the offline nested attack alone cannot break; works with libnfc-supported readers.
 * [MifareClassicTool](https://github.com/ikarus23/MifareClassicTool) - Android app for reading, writing, and analysing MIFARE Classic RFID tags.
 * [NFC_Apdu_Spy](https://github.com/Menrix/NFC_Apdu_Spy) - Flipper Zero app that emulates an ISO14443-4A tag and logs the APDUs exchanged with a reader, for reverse-engineering NFC device conversations.
+* [OpenSC](https://github.com/OpenSC/OpenSC) - Open-source smart card tools and PKCS#11 middleware for using cryptographic tokens and secure elements from host applications.
 * [Virtual Smart Card Architecture](https://github.com/frankmorgner/vsmartcard) - Umbrella project for emulating smart cards and readers, including a PC/SC relay, USB CCID emulator, remote reader, and Android smart-card emulator for APDU-level research.
 
 ### RF Tools (Non-SDR)
