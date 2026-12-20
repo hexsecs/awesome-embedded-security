@@ -1964,6 +1964,61 @@
       "url": "https://github.com/kvx17/kvxputer",
       "reason": "Cardputer pentest firmware overlapping listed ESP32 Marauder, GhostESP, and Bruce-class multitools.",
       "date": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/anjulahettige/sb-reconcile",
+      "reason": "Desktop UEFI Secure Boot database reconciliation, not embedded-specific; two days old.",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/kasnria001/mtk_preloader_txwin_exploit",
+      "reason": "Single-vulnerability MediaTek preloader exploit, not reusable tooling.",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/shrijeetdev/firmware-lens",
+      "reason": "Browser Binwalk-style scanner overlapping listed Binwalk, moria, and mithril; unmaintained since creation.",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/kdsmith18542/cra-kit",
+      "reason": "Zero-star, days-old CRA SBOM sidecar; unproven against the listed SBOM stack.",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/mkinfe/secure-boot-ecdsa",
+      "reason": "Single-author Cortex-M secure boot core overlapping production-grade listed MCUboot and wolfBoot, with no adoption.",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/aizelin/aizelin-secure-boot",
+      "reason": "Formally verified secure-boot component of a single personal OS project; two days old.",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/thefatmoop/rf-scope-p4-c5",
+      "reason": "General-purpose SDR receiver tied to one board combination; not security-specific and overlaps listed SDR software.",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/Sacha-FALL/CMP-Pogo",
+      "reason": "Single-board voltage-glitching jig overlapping listed ga100vfi for the same silicon; unclear license.",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/home-controls/zigbee-sniffer",
+      "reason": "Home-automation Zigbee troubleshooting add-on that never transmits; not security tooling.",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/doskey/PocketRF",
+      "reason": "Flipper Zero firmware port to Cardputer Zero; derivative multitool in a section already covering Bruce, Marauder, and GhostESP.",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/WilliamChen55/rfid-nfc-toolkit",
+      "reason": "Tag identification toolkit with thin differentiation from listed libnfc, MifareClassicTool, Proxmark3, and ChameleonUltra.",
+      "date": "2026-12-20"
     }
   ]
 }
