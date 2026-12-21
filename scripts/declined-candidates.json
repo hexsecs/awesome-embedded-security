@@ -2019,6 +2019,21 @@
       "url": "https://github.com/WilliamChen55/rfid-nfc-toolkit",
       "reason": "Tag identification toolkit with thin differentiation from listed libnfc, MifareClassicTool, Proxmark3, and ChameleonUltra.",
       "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/Andymas82/QianNiao-FH8616-Camera-Research",
+      "reason": "Single-device reverse-engineering write-up of one $6 camera; device-specific research rather than reusable tooling or a general reference.",
+      "date": "2026-12-21"
+    },
+    {
+      "url": "https://github.com/seedon198/Shuriken-MKI",
+      "reason": "Two-star, days-old ESP32-S3 badge multitool overlapping listed Bruce, Marauder, GhostESP, and ESP32 Bit Pirate-class tools.",
+      "date": "2026-12-21"
+    },
+    {
+      "url": "https://github.com/student4-0-4/DebugLensEdge",
+      "reason": "Two-star, weeks-old IoT diagnostics project with no adoption evidence against listed assessment tooling.",
+      "date": "2026-12-21"
     }
   ]
 }
