@@ -258,6 +258,7 @@ Validated in CI (markdown lint, awesome-lint, duplicate and ordering checks). A 
 * [iotaudit](https://github.com/emirmrkaljevic/iotaudit) - Audits smart-home devices on a local network, grading plaintext traffic, open ports, and outbound connections in an HTML report.
 * [KillerBee](https://github.com/riverloopsec/killerbee) - IEEE 802.15.4/ZigBee security research framework for capturing, injecting, and analyzing ZigBee network traffic using compatible radio hardware.
 * [libcoap](https://libcoap.net/) - C implementation of CoAP with DTLS support for secure IoT communication.
+* [PQMesh](https://github.com/nazeeh111/PQMesh) - Experimental mutually authenticated post-quantum DTLS 1.3 endpoints and reproducible sleepy-link experiments for Thread, in JavaScript and Python.
 * [TinyPKI](https://github.com/kakahuote1/TinyPKI) - Lightweight C11 PKI core for constrained IoT and edge networks, with ECQV implicit certificates, sparse Merkle revocation proofs, and Merkle Mountain Range issuance transparency.
 * [TLS for MQTT](https://mqtt.org/faq/) - Overview of TLS implementation for MQTT brokers and clients.
 * [U-Fuzz](https://github.com/asset-group/U-Fuzz) - Universal stateful fuzzer that infers a protocol's state machine from a handful of benign packet captures, then generates crashing test cases; demonstrated against CoAP, Zigbee, and 5G NR.
