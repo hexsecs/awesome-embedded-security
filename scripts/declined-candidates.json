@@ -1412,7 +1412,7 @@
     },
     {
       "url": "https://github.com/ivica00/bionz-x-research",
-      "reason": "Camera firmware reverse engineering without a security angle; owner declined 2026-12-01 \u2014 not security.",
+      "reason": "Camera firmware reverse engineering without a security angle; owner declined 2026-12-01 — not security.",
       "date": "2026-12-01"
     },
     {
@@ -1939,6 +1939,141 @@
       "url": "https://github.com/Lularible/hsm-book",
       "reason": "Small unlicensed HSM book project; too immature and unclearly licensed to list as a training resource.",
       "date": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/google/testrun",
+      "reason": "IoT network/security qualification tool for Google's Building Operating System program; vendor compliance testing overlapping listed assessment tools.",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/kayranfatih/awesome-iot-and-hardware-security",
+      "reason": "Small overlapping awesome list; listed Connected Things and fkie-cad lists already cover this ground.",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/kayranfatih/awesome-embedded-linux-security",
+      "reason": "Small overlapping awesome list; listed Embedded and IoT Security list already covers this ground.",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/amd2g2zz/kunglao-agent",
+      "reason": "Young LLM reverse-engineering agent overlapping listed onepct and Treasure Map; too immature to list.",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/kvx17/kvxputer",
+      "reason": "Cardputer pentest firmware overlapping listed ESP32 Marauder, GhostESP, and Bruce-class multitools.",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/anjulahettige/sb-reconcile",
+      "reason": "Desktop UEFI Secure Boot database reconciliation, not embedded-specific; two days old.",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/kasnria001/mtk_preloader_txwin_exploit",
+      "reason": "Single-vulnerability MediaTek preloader exploit, not reusable tooling.",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/shrijeetdev/firmware-lens",
+      "reason": "Browser Binwalk-style scanner overlapping listed Binwalk, moria, and mithril; unmaintained since creation.",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/kdsmith18542/cra-kit",
+      "reason": "Zero-star, days-old CRA SBOM sidecar; unproven against the listed SBOM stack.",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/mkinfe/secure-boot-ecdsa",
+      "reason": "Single-author Cortex-M secure boot core overlapping production-grade listed MCUboot and wolfBoot, with no adoption.",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/aizelin/aizelin-secure-boot",
+      "reason": "Formally verified secure-boot component of a single personal OS project; two days old.",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/thefatmoop/rf-scope-p4-c5",
+      "reason": "General-purpose SDR receiver tied to one board combination; not security-specific and overlaps listed SDR software.",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/Sacha-FALL/CMP-Pogo",
+      "reason": "Single-board voltage-glitching jig overlapping listed ga100vfi for the same silicon; unclear license.",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/home-controls/zigbee-sniffer",
+      "reason": "Home-automation Zigbee troubleshooting add-on that never transmits; not security tooling.",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/doskey/PocketRF",
+      "reason": "Flipper Zero firmware port to Cardputer Zero; derivative multitool in a section already covering Bruce, Marauder, and GhostESP.",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/WilliamChen55/rfid-nfc-toolkit",
+      "reason": "Tag identification toolkit with thin differentiation from listed libnfc, MifareClassicTool, Proxmark3, and ChameleonUltra.",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/Andymas82/QianNiao-FH8616-Camera-Research",
+      "reason": "Single-device reverse-engineering write-up of one $6 camera; device-specific research rather than reusable tooling or a general reference.",
+      "date": "2026-12-21"
+    },
+    {
+      "url": "https://github.com/seedon198/Shuriken-MKI",
+      "reason": "Two-star, days-old ESP32-S3 badge multitool overlapping listed Bruce, Marauder, GhostESP, and ESP32 Bit Pirate-class tools.",
+      "date": "2026-12-21"
+    },
+    {
+      "url": "https://github.com/student4-0-4/DebugLensEdge",
+      "reason": "Two-star, weeks-old IoT diagnostics project with no adoption evidence against listed assessment tooling.",
+      "date": "2026-12-21"
+    },
+    {
+      "url": "https://github.com/Atom1cByte/keyfall",
+      "reason": "Alpha firmware trust/PQC inventory overlapping listed pqscan, with no adoption yet.",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/samliumay/ble-security-audit-kit",
+      "reason": "Day-old dual-MCU BLE audit proof of concept; unproven against listed BLE tooling.",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/Adam-ZS/cydra",
+      "reason": "ESP32 Cheap Yellow Display Wi-Fi multitool overlapping listed ESP32 Marauder and GhostESP.",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/turkananation/pqverify",
+      "reason": "Single-star post-quantum hardware verification harness for its author's own lab stack, not general embedded-security tooling.",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/hesperus-project/hesperus-emulator",
+      "reason": "Single-camera (Panasonic LUMIX S9) emulator; not security tooling.",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/naviyanka/EnableGreyedADB",
+      "reason": "Single device-family Android TV ADB research documentation, not reusable tooling or a general reference.",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/pratamaizzat/ot-mcp-gate",
+      "reason": "Days-old OT/IT MCP gateway; industrial network plumbing rather than embedded-security tooling.",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/vegantransistor/BoschSmartHome",
+      "reason": "2023 single-device EMFI write-up replicating a 2021 EFM32 technique; device-specific and unlicensed.",
+      "date": "2026-12-22"
     }
   ]
 }
