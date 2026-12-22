@@ -2034,6 +2034,46 @@
       "url": "https://github.com/student4-0-4/DebugLensEdge",
       "reason": "Two-star, weeks-old IoT diagnostics project with no adoption evidence against listed assessment tooling.",
       "date": "2026-12-21"
+    },
+    {
+      "url": "https://github.com/Atom1cByte/keyfall",
+      "reason": "Alpha firmware trust/PQC inventory overlapping listed pqscan, with no adoption yet.",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/samliumay/ble-security-audit-kit",
+      "reason": "Day-old dual-MCU BLE audit proof of concept; unproven against listed BLE tooling.",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/Adam-ZS/cydra",
+      "reason": "ESP32 Cheap Yellow Display Wi-Fi multitool overlapping listed ESP32 Marauder and GhostESP.",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/turkananation/pqverify",
+      "reason": "Single-star post-quantum hardware verification harness for its author's own lab stack, not general embedded-security tooling.",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/hesperus-project/hesperus-emulator",
+      "reason": "Single-camera (Panasonic LUMIX S9) emulator; not security tooling.",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/naviyanka/EnableGreyedADB",
+      "reason": "Single device-family Android TV ADB research documentation, not reusable tooling or a general reference.",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/pratamaizzat/ot-mcp-gate",
+      "reason": "Days-old OT/IT MCP gateway; industrial network plumbing rather than embedded-security tooling.",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/vegantransistor/BoschSmartHome",
+      "reason": "2023 single-device EMFI write-up replicating a 2021 EFM32 technique; device-specific and unlicensed.",
+      "date": "2026-12-22"
     }
   ]
 }
