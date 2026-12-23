@@ -2074,6 +2074,31 @@
       "url": "https://github.com/vegantransistor/BoschSmartHome",
       "reason": "2023 single-device EMFI write-up replicating a 2021 EFM32 technique; device-specific and unlicensed.",
       "date": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/xdr0p/stuttometer",
+      "reason": "Windows ETW frame-pacing/stutter diagnostic; matched only on 'glitch', not embedded security.",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/mehmetpeng/image-line-gross-beat",
+      "reason": "Windows audio glitch-effect plugin; not embedded security.",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/sandbranchgrey/unfiltered-audio-tails",
+      "reason": "Windows audio reverb/glitch plugin; not embedded security.",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/indecenti/NucleoOs",
+      "reason": "M5Stack Cardputer hobby OS with a security-lab feature; not an embedded-security tool or reference, and no recognised license.",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/microtun/microtun-boot",
+      "reason": "Rust MCUboot-format secure bootloader, but PolyForm Noncommercial source-available (no open-source edition) and a self-described experimental prototype overlapping listed MCUboot/wolfBoot.",
+      "date": "2026-12-23"
     }
   ]
 }
