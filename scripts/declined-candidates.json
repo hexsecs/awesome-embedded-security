@@ -2099,6 +2099,46 @@
       "url": "https://github.com/microtun/microtun-boot",
       "reason": "Rust MCUboot-format secure bootloader, but PolyForm Noncommercial source-available (no open-source edition) and a self-described experimental prototype overlapping listed MCUboot/wolfBoot.",
       "date": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/Intelfy-Co/rbx-headless",
+      "reason": "Roblox Luau test runner; matched only on 'fault injection', not embedded security.",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/gutrfgtd-cyber/coregold-usdt-vcc-connected-embodied-home-edge-ai-iot-subscriptions-guide",
+      "reason": "Promotional smart-home/AI subscriptions guide, not an embedded-security resource.",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/kristofermeyer9-cloud/coregold-usdt-vcc-unitree-humanoid-robot-gpt-moment-hardware-sourcing-guide",
+      "reason": "Promotional humanoid-robot hardware sourcing guide, not embedded security.",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/d1shburn/eac-nix",
+      "reason": "Desktop NixOS Easy Anti-Cheat setup with Secure Boot integration; not embedded security.",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/BH3GEI/bad-apple-cache-side-channel",
+      "reason": "Desktop CPU L1D cache timing demo; not embedded-specific.",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/sumleo/awesome-astra-side-channel",
+      "reason": "AI model side-channel test collection; not embedded security.",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/THU-HAS/ZenFetch",
+      "reason": "AMD Zen desktop/server prefetcher side-channel paper artifact; not embedded-specific.",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/hina-kura49/hwntools",
+      "reason": "Duplicate of the already-listed reflex-hs/hwntools.",
+      "date": "2026-12-24"
     }
   ]
 }
