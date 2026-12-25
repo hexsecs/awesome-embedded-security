@@ -528,6 +528,7 @@ Validated in CI (markdown lint, awesome-lint, duplicate and ordering checks). A 
 * [OWASP IoT Security Testing Guide](https://github.com/OWASP/owasp-istg) - Methodology and test catalog for repeatable IoT penetration testing and security assessments.
 * [OWASP IoT Security Verification Standard](https://github.com/OWASP/IoT-Security-Verification-Standard-ISVS) - Open standard of security requirements for IoT ecosystems, spanning hardware platforms, software platforms, communications and user-space applications, for use across design, development and testing.
 * [PSA Certified](https://www.psacertified.org/) - IoT security framework, certification scheme, and developer resources for device, silicon, software, and root-of-trust security.
+* [What Zephyr, ESP-IDF, Yocto, Buildroot and OpenWrt Write Into an SBOM](https://cenitia.com/library/firmware-sbom-build-tools-measured) - Measured comparison of the SBOMs that five firmware build tools produce by default, counting identifiers, suppliers, licenses, and dependency links per component.
 
 ### Standards and Regulation
 
