@@ -2139,6 +2139,71 @@
       "url": "https://github.com/hina-kura49/hwntools",
       "reason": "Duplicate of the already-listed reflex-hs/hwntools.",
       "date": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/Foxboron/age-plugin-tpm",
+      "reason": "TPM 2.0 plugin for the age file-encryption tool; desktop crypto, not embedded security.",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/tkhq/qos",
+      "reason": "QuorumOS TEE computation layer for crypto/key management; cloud-TEE scope overlapping listed TEE entries.",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/efi4st/efi4st",
+      "reason": "Automatic embedded-Linux firmware analysis for fuzzing prep; thin docs and overlaps listed FACT/emba.",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/automotive-security/Automotive-Security-Timeline",
+      "reason": "Automotive security events dataset; automotive-list scope and no license.",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/selmux/ot-security-handbook",
+      "reason": "ICS/OT cybersecurity handbook; adjacent industrial scope, brand-new, license unclear.",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/auratechkick/HackCard",
+      "reason": "ESP32-S3/RP2350 security-education firmware; no license, overlaps listed ESP32 toolkits.",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/at0m-b0mb/GlitchTrigger-FlipperZero",
+      "reason": "Small single-purpose Flipper Zero GPIO glitch-pulse app; overlaps listed fault-injection tooling.",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/fbettag/uid_brute_smarter",
+      "reason": "Flipper Zero NFC UID bruteforcer; niche single-purpose app, license unclear.",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/antoniovazquezblanco/GhidraInvalidMemoryRefs",
+      "reason": "Tiny Ghidra plugin for firmware memory mapping; no license, too narrow vs listed Ghidra tooling.",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/PabloSoage/sh705x-emu",
+      "reason": "Renesas SH705x ECU emulator; automotive-ECU niche, better fit for the automotive list.",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/OpenSparklink/nearlink_sdr_zynq",
+      "reason": "NearLink/SparkLink SDR implementation; days old, niche protocol stack rather than security tooling.",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/GlobalPlatform/psa-api",
+      "reason": "PSA API documentation source; PSA Certified and TF-M already listed, adds nothing.",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/in-toto/attestation",
+      "reason": "in-toto already listed via in-toto.io; attestation sub-repo is a duplicate.",
+      "date": "2026-12-25"
     }
   ]
 }
