@@ -2204,6 +2204,46 @@
       "url": "https://github.com/in-toto/attestation",
       "reason": "in-toto already listed via in-toto.io; attestation sub-repo is a duplicate.",
       "date": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/leonkalema/garimoto",
+      "reason": "Automotive CAN/UDS/DoIP testing framework; automotive-list scope, already listed there.",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/mayday5000/HyperProbe",
+      "reason": "x86 PC UEFI/Secure Boot analysis hypervisor; not embedded-specific, 3 stars.",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/KaraZajac/KAT-Mobile",
+      "reason": "Android companion to already-listed KAT; near-overlap with no clear reason to list both.",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/doubleloves/lumix-s5m2x-research",
+      "reason": "Single-device Panasonic camera firmware research log; unclear license.",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/ASDguy9527/Syzygy",
+      "reason": "Device-specific U-Boot ports for ZTE ONTs/routers, not a security tool; no clear license.",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/ZarQ00/echo-dot-4-brownie",
+      "reason": "Single-device Echo Dot bootloader-unlock log, self-described as blocked; one day of activity.",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/lloesche/nactwin",
+      "reason": "Single Continental head-unit digital twin; not a general security resource.",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/blueshieldtechsolutions/patchgap",
+      "reason": "Firmware component-vulnerability scanner; 0 stars, single-day, overlaps listed firmware-SBOM tooling.",
+      "date": "2026-12-26"
     }
   ]
 }
