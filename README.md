@@ -406,6 +406,7 @@ Validated in CI (markdown lint, awesome-lint, duplicate and ordering checks). A 
 
 * [DSView](https://github.com/DreamSourceLab/DSView) - GUI for DreamSourceLab's logic analyzers and oscilloscopes, built on the sigrok project.
 * [LogicAnalyzer](https://github.com/gusmanb/logicanalyzer) - Open hardware and software logic analyzer for the RP2040 and RP2350, capturing up to 24 channels at 100 Msps from a Raspberry Pi Pico and daisy-chaining up to five boards.
+* [OpenWave](https://github.com/buenoshun/OpenWave) - Windows GUI over UrJTAG that displays live boundary-scan pin states from JTAG-connected chips as a logic-analyzer timing diagram, aimed at motherboard power/reset sequencing at roughly 20 Hz rather than bus decoding.
 * [Saleae](https://www.saleae.com/) 💰 - Commercial logic analyzer hardware ($149–$499+) with proprietary software; widely used for decoding SPI, I2C, UART, and other embedded protocols.
 * [Sigrok](https://sigrok.org/) - Portable, cross-platform, Free/Libre/Open-Source signal analysis software suite that supports various device types (e.g. logic analyzers, oscilloscopes, and many more).
 
