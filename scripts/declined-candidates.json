@@ -2244,6 +2244,46 @@
       "url": "https://github.com/blueshieldtechsolutions/patchgap",
       "reason": "Firmware component-vulnerability scanner; 0 stars, single-day, overlaps listed firmware-SBOM tooling.",
       "date": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/jepsen-io/jepsen",
+      "reason": "Distributed-systems fault injection, not embedded or hardware fault injection.",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://github.com/confidential-dot-ai/confidential-kubernetes",
+      "reason": "Cloud confidential-computing/Kubernetes TEEs, not embedded-specific.",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://github.com/evervault/enclaves",
+      "reason": "Hosted cloud enclave deployment service; commercial/cloud, not embedded.",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://github.com/ludwig-v/psa-nac-firmware-reverse-engineering",
+      "reason": "Single automotive head-unit reverse engineering; automotive-list scope.",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://github.com/oddsolutions/sabrina-unlock",
+      "reason": "Single-device Chromecast secure-boot bypass; no license, not reusable tooling.",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://github.com/suoten/ProtoForge",
+      "reason": "Industrial protocol simulator for SCADA training; ICS simulation, not security tooling.",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://github.com/wolfSSL/wolfMQTT",
+      "reason": "Already listed via the wolfssl.com product page; repository URL is a duplicate.",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://github.com/BishopFox/zigdiggity",
+      "reason": "ZigBee toolkit dormant since 2021 with no license; KillerBee and WHAD already cover the niche.",
+      "date": "2026-12-27"
     }
   ]
 }
