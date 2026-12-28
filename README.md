@@ -59,6 +59,7 @@ Validated in CI (markdown lint, awesome-lint, duplicate and ordering checks). A 
 ### Binary Parsing and Analysis Tools
 
 * [argXtract](https://github.com/projectbtle/argXtract) 🗄️ - Statically extracts arguments to SVC calls and HAL functions from stripped ARM Cortex-M BLE firmware without symbol tables, enabling security audits of Nordic and similar binaries. ACSAC 2021.
+* [Behemoth](https://github.com/TheMalwareGuardian/Behemoth) - Ghidra-based UEFI vulnerability research framework that generates EDK2 type archives from source, reconstructs stripped DXE driver semantics, and hunts dangerous patterns across the boot chain; the tool behind the Hardwear.io Netherlands 2026 talk listed below.
 * [Binwalk](https://github.com/ReFirmLabs/binwalk) - Fast, easy to use tool for analyzing, reverse engineering, and extracting firmware images.
 * [CERT UEFI Parser](https://github.com/cmu-sei/cert-uefi-parser) - Python tool for inspecting UEFI firmware ROM images and installers, recovering module, phase, protocol, and dependency structure for vulnerability research.
 * [checksec](https://github.com/slimm609/checksec) - Go tool reporting binary hardening flags (NX, PIE, RELRO, stack canary, FORTIFY_SOURCE) on ELF executables extracted from firmware, with JSON and XML output and kernel config auditing; rewritten from the original shell script.
@@ -572,6 +573,7 @@ List of security lists.
     * [Awesome ICS/SCADA Writeups](https://github.com/neutrinoguy/awesome-ics-writeups) - Collection of ICS/SCADA security writeups: exploitation research, vendor blogs, talks, and CTF write-ups covering OT and IIoT.
 * Embedded
   * [Awesome Bluetooth Security](https://github.com/engn33r/awesome-bluetooth-security) - Bluetooth BR/EDR, LE, and Mesh security resources, including a vulnerability table, conference talks, and tools.
+  * [Awesome Hardware Hacking and IoT Security](https://github.com/JoasASantos/Awesome-Hardware-and-IoT-Hacking) - Curated hardware hacking and IoT security study path covering techniques, tools, firmware analysis, wireless and protocol research, books, papers, and trainings.
   * [Awesome Side-Channel Attacks](https://github.com/phonchi/awesome-side-channel-attack) - Curated collection of side-channel attack resources spanning tutorials, leakage-assessment papers and datasets, conferences, and analysis tooling.
   * [Awesome UEFI Security](https://github.com/river-li/awesome-uefi-security) - Curated collection of UEFI security papers, tools, exploits, talks, and CTF challenges.
   * [Connected Things](https://github.com/V33RU/awesome-connected-things-sec) - Security resources for connected devices spanning IoT, automotive, medical, and SCADA, covering hardware, firmware, and radio tooling alongside research write-ups.
