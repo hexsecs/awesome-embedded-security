@@ -2284,6 +2284,46 @@
       "url": "https://github.com/BishopFox/zigdiggity",
       "reason": "ZigBee toolkit dormant since 2021 with no license; KillerBee and WHAD already cover the niche.",
       "date": "2026-12-27"
+    },
+    {
+      "url": "https://github.com/fkie-cad/FACT_core",
+      "reason": "Already listed via the FACT project site; repository URL is a duplicate.",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://github.com/zhameersheraz/esp32sec",
+      "reason": "ESP32/ESP8266 toolkit with no clear license; overlaps listed ESP32 firmware tooling.",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://github.com/KarpelesLab/glitchshield",
+      "reason": "Days-old, zero-star Rust port of GlitchShield countermeasures with no adoption yet.",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://github.com/HI-REST/hfim",
+      "reason": "Fault injection for reliability/soft-error simulation, not security testing; zero stars.",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.12917",
+      "reason": "MatterProbe is an arXiv preprint with no public artifact or venue yet; revisit if published with code.",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.14384",
+      "reason": "Claris LLM taint analysis is an arXiv preprint with no public artifact yet; revisit if published with code.",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://github.com/Indspl0it/blue-tap",
+      "reason": "Two-star Bluetooth framework claiming 101 modules and 0-day hunting; unverified and overlaps BlueToolkit.",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://github.com/oob-iot-sec-labs/OOB-Beyond",
+      "reason": "One-star AI multi-agent IoT auditing framework; overlaps listed LLM firmware tooling with no track record.",
+      "date": "2026-12-28"
     }
   ]
 }
