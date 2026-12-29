@@ -1412,7 +1412,7 @@
     },
     {
       "url": "https://github.com/ivica00/bionz-x-research",
-      "reason": "Camera firmware reverse engineering without a security angle; owner declined 2026-12-01 — not security.",
+      "reason": "Camera firmware reverse engineering without a security angle; owner declined 2026-12-01 \u2014 not security.",
       "date": "2026-12-01"
     },
     {
@@ -2324,6 +2324,46 @@
       "url": "https://github.com/oob-iot-sec-labs/OOB-Beyond",
       "reason": "One-star AI multi-agent IoT auditing framework; overlaps listed LLM firmware tooling with no track record.",
       "date": "2026-12-28"
+    },
+    {
+      "url": "https://github.com/lingrino/go-fault",
+      "reason": "Software fault-injection library for Go services, not embedded or hardware fault injection.",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/Lularible/from-sand-to-ruts",
+      "reason": "General automotive embedded-engineering book with no clear license; automotive-list scope, not security-specific.",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/SKGleba/teensy4vfi",
+      "reason": "Sparse personal learning project for Teensy voltage glitching; PicoGlitcher and Faulty Cat already cover the niche with documentation.",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/resilient-arch-lab/BitCrusher",
+      "reason": "Open EMFI platform still under construction with no adoption yet; revisit when the design is verified and documented.",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/chipsalliance/caliptra-cfi",
+      "reason": "Small code-flow-integrity submodule of the already-listed Caliptra root of trust; not a standalone entry.",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/christopherowen/dgx-spark-fan-control",
+      "reason": "Fan-control utility that merely signs with Secure Boot; not a security tool.",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/Azure-Samples/microsoft-azure-attestation",
+      "reason": "Cloud TEE attestation sample for Azure, not embedded-specific.",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/seuros/meridian",
+      "reason": "UEFI boot manager for desktop operating systems, not an embedded security resource.",
+      "date": "2026-12-29"
     }
   ]
 }
