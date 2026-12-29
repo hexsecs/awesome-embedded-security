@@ -224,6 +224,7 @@ Validated in CI (markdown lint, awesome-lint, duplicate and ordering checks). A 
 * [Teaclave TrustZone SDK](https://github.com/apache/teaclave-trustzone-sdk) - Rust SDK for developing ARM TrustZone trustlets on OP-TEE, with memory-safe APIs for secure-world services.
 * [Trusted Firmware-M](https://trustedfirmware-m.readthedocs.io/en/latest/) - Open-source secure firmware for Arm Cortex-M TrustZone systems, providing isolation, secure services, and PSA security APIs.
 * [Trusty TEE](https://source.android.com/docs/security/features/trusty) - Trusted Execution Environment used in Android for secure services and keystore.
+* [Vyond](https://github.com/Samsung/Vyond) - Samsung secure OS for RISC-V with a Rust security monitor providing enclave isolation, plus a WorldGuard physical-memory isolation implementation on the Chipyard SoC generator.
 
 ### Root of Trust and TPM
 
@@ -382,6 +383,7 @@ Validated in CI (markdown lint, awesome-lint, duplicate and ordering checks). A 
 ### Side-Channel Analysis
 
 * [ChipWhisperer](https://github.com/newaetech/chipwhisperer) - An open-source toolchain for side-channel power analysis and fault injection attacks with complete hardware and software stack.
+* [Chipwhisperer-Enhanced-Plugins](https://github.com/hal-lab-u-tokyo/chipwhisperer-enhanced-plugins) - University of Tokyo plugin set extending ChipWhisperer with SAKURA-X, ESP32 and CW305/CW310 targets, VISA and PicoScope capture devices, and many-core/GPU-accelerated correlation power analysis. IEEE TCAD 2026.
 * [Daredevil](https://github.com/SideChannelMarvels/Daredevil) - Multi-core correlation power analysis tool supporting higher-order attacks, part of the SideChannelMarvels toolset.
 * [esp32-s3-hdmi-tempest](https://github.com/casaroli/esp32-s3-hdmi-tempest) - Reconstructs an HDMI monitor's picture from its cable's radio leakage using only an ESP32-S3 dev board, putting the Wi-Fi radio into an undocumented raw I/Q capture mode near 1.9-2.7 GHz and folding samples on-chip; a TEMPEST/Van Eck side channel on commodity hardware.
 * [Jlsca](https://github.com/Keysight/Jlsca) - Side-channel analysis toolkit in Julia, geared toward correlation and linear regression attacks over large trace sets.
@@ -537,6 +539,7 @@ Validated in CI (markdown lint, awesome-lint, duplicate and ordering checks). A 
 ### Security Assessment and Design Guidance
 
 * [Anti-Crime Ecosystem Research](https://github.com/GainSec/anti-crime-ecosystem-research) - Independent white paper documenting 51 security findings, 22 with assigned CVEs, across gunshot detection systems, license plate readers, and compute modules.
+* [ENISA Secure by Design and Default Playbook](https://www.enisa.europa.eu/publications/enisa-secure-by-design-and-default-playbook) - Practical guide (v1.0, July 2026) with 22 secure-by-design and secure-by-default playbooks for SME manufacturers of products with digital elements, each with a checklist, minimum evidence and release gate; also published as Markdown under CC BY 4.0.
 * [OTA Firmware Updates for Embedded Devices](https://indeema.com/blog/ota-firmware-updates) - Practical design guide to OTA updates on constrained devices: update delivery, secure boot and signature checks, and rollback testing.
 * [OWASP IoT Security Testing Guide](https://github.com/OWASP/owasp-istg) - Methodology and test catalog for repeatable IoT penetration testing and security assessments.
 * [OWASP IoT Security Verification Standard](https://github.com/OWASP/IoT-Security-Verification-Standard-ISVS) - Open standard of security requirements for IoT ecosystems, spanning hardware platforms, software platforms, communications and user-space applications, for use across design, development and testing.
@@ -546,6 +549,7 @@ Validated in CI (markdown lint, awesome-lint, duplicate and ordering checks). A 
 
 * [Common Criteria](https://www.commoncriteriaportal.org/) - ISO/IEC 15408 security evaluation framework, with the public database of certified products and the protection profiles they were evaluated against.
 * [EN 40000-1-1 and EN 40000-1-2](https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-11-19-cra-standards-en-40000-1-1-and-en-40000-1-2) - First European standards supporting the Cyber Resilience Act under standardisation request M/606: Part 1-1 is the EN 40000 vocabulary and Part 1-2 covers cybersecurity principles, product risk management, and lifecycle activities. Obtained through national standards catalogues; neither is yet cited in the Official Journal, so neither gives presumption of conformity.
+* [ENISA Technical Advisory for Software Bill of Materials](https://www.enisa.europa.eu/publications/enisa-technical-advisory-for-software-bill-of-materials) - Practical SBOM adoption guidance (October 2026) for SMEs and open-source stewards, covering implementation architecture and data flows, an indicative SBOM threat model, and ecosystem security measures.
 * [ETSI EN 303 645](https://www.etsi.org/deliver/etsi_en/303600_303699/303645/02.01.01_60/) - Consumer IoT security baseline of 33 provisions, used as the basis for national schemes in the UK, Singapore, Finland, and Australia.
 * [EU Cyber Resilience Act](https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act) - Regulation 2024/2847, setting security requirements and vulnerability reporting obligations for products with digital elements sold in the EU.
 * [EU Cyber Resilience Act Guidance](https://eur-lex.europa.eu/eli/C/2026/6013/oj/eng) - European Commission guidance C/2026/6013 on applying Regulation (EU) 2024/2847, with 67 worked examples covering scope, free and open-source software, substantial modification, support periods, and Article 14 vulnerability reporting.
