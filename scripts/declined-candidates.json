@@ -2364,6 +2364,46 @@
       "url": "https://github.com/seuros/meridian",
       "reason": "UEFI boot manager for desktop operating systems, not an embedded security resource.",
       "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/CaptainKAZ/hajimi",
+      "reason": "Nine-day-old AI-native JTAG IDE with seven stars and no adoption yet; revisit if it gains users.",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://github.com/martyn-in/ironroot",
+      "reason": "Days-old zero-star static firmware analysis platform overlapping listed firmware scanners, with no track record yet.",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://github.com/founder4/firmlab",
+      "reason": "Days-old zero-star firmware analysis workbench overlapping listed firmware scanners, with no adoption yet.",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://github.com/awinton64/bomwitness",
+      "reason": "Zero-star hackathon prototype for SBOM verification, unmaintained since the event; revisit if developed further.",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://github.com/achenna-source/complete-yet-blind",
+      "reason": "Replication package for an unpublished firmware SBOM article with no venue or adoption yet; revisit if published.",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://github.com/JimKnopfIoT/properprobe",
+      "reason": "Early-version two-star JTAG boundary-scan waveform viewer; general debug tooling rather than a security resource.",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://github.com/nlhans/AnyLink",
+      "reason": "Work-in-progress zero-star SWD debugger board derived from hybridlink; general debug hardware, not security-specific.",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://github.com/DanSimon/esp32-swd",
+      "reason": "One-star CMSIS-DAP SWD probe firmware overlapping established debug probes; general debug tooling, not security-specific.",
+      "date": "2026-12-30"
     }
   ]
 }
