@@ -2404,6 +2404,46 @@
       "url": "https://github.com/DanSimon/esp32-swd",
       "reason": "One-star CMSIS-DAP SWD probe firmware overlapping established debug probes; general debug tooling, not security-specific.",
       "date": "2026-12-30"
+    },
+    {
+      "url": "https://github.com/kernelkit/infix",
+      "reason": "General embedded Linux network-appliance OS; security is one pillar, not a security resource.",
+      "date": "2026-12-31"
+    },
+    {
+      "url": "https://github.com/Coldcard/firmware",
+      "reason": "Hardware-wallet product firmware, not an embedded security tool or reference.",
+      "date": "2026-12-31"
+    },
+    {
+      "url": "https://github.com/VoltCyclone/PCILeechFWGenerator",
+      "reason": "Desktop PCIe DMA firmware generator for pcileech; not embedded-specific.",
+      "date": "2026-12-31"
+    },
+    {
+      "url": "https://github.com/mrcyberharsh/iot-hunter",
+      "reason": "Seven-star generic IoT assessment toolkit with no adoption yet; revisit if it gains users.",
+      "date": "2026-12-31"
+    },
+    {
+      "url": "https://github.com/StackOverBuffer/hardware-hacking",
+      "reason": "Seven-star personal teardown notes collection overlapping listed training resources.",
+      "date": "2026-12-31"
+    },
+    {
+      "url": "https://github.com/webbedgem/awesome-firmware-security-tools",
+      "reason": "Days-old zero-star firmware tool list duplicating this list's own coverage.",
+      "date": "2026-12-31"
+    },
+    {
+      "url": "https://github.com/JamesMarcusAnderson/firmware-security-toolkit",
+      "reason": "Zero-star firmware scanner overlapping listed firmware analysis tools, with no adoption yet.",
+      "date": "2026-12-31"
+    },
+    {
+      "url": "https://github.com/namannavneet25/FuzzMaxxer",
+      "reason": "Days-old one-star firmware rehosting/fuzzing product overlapping listed fuzzers, with no track record yet.",
+      "date": "2026-12-31"
     }
   ]
 }
