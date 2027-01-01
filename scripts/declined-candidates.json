@@ -2444,6 +2444,31 @@
       "url": "https://github.com/namannavneet25/FuzzMaxxer",
       "reason": "Days-old one-star firmware rehosting/fuzzing product overlapping listed fuzzers, with no track record yet.",
       "date": "2026-12-31"
+    },
+    {
+      "url": "https://github.com/zfi2/segfuck",
+      "reason": "Prank anti-decompiler for Linux ELF binaries, not embedded-specific; revisit if it becomes a maintained protection tool.",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/AZGDO/flex",
+      "reason": "Days-old general-purpose decompiler with no recognised open-source license and no adoption yet; revisit if licensed and established.",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/Foadsf/binspec",
+      "reason": "Week-old general binary-specification tool overlapping listed decompilers, with no embedded-specific track record yet; revisit if adoption grows.",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/Componentopierce/redec",
+      "reason": "x86/x64 Windows-only decompiler, not embedded-specific.",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/firmware-ids/firmware-ids",
+      "reason": "Zero-star identifier dataset with no license and a single day of activity; revisit if maintained and adopted.",
+      "date": "2027-01-01"
     }
   ]
 }
