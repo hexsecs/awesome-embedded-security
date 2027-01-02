@@ -83,6 +83,7 @@ Validated in CI (markdown lint, awesome-lint, duplicate and ordering checks). A 
 * [unblob](https://github.com/onekey-sec/unblob) - Fast, accurate firmware extraction engine from ONEKEY supporting 100+ archive, compression, and filesystem formats with fewer false positives than Binwalk. Presented at DEF CON 30.
 * [vmlinux-to-elf](https://github.com/marin-m/vmlinux-to-elf) - Recovers a fully analyzable ELF from a raw kernel image by extracting the kernel symbol table (kallsyms).
 * [VulHunt](https://github.com/vulhunt-re/vulhunt) - Lua-rule-based vulnerability detection framework from Binarly's research team that operates across disassembly, IR, and decompiled code simultaneously, with dedicated UEFI module scanning support.
+* [Wairz](https://github.com/CrimsonGlory/wairz) - AI-assisted firmware analysis platform exposing unpacking, binary analysis, SBOM/CVE scanning, emulation, and security assessment as MCP tools for agent-driven assessment of Linux and RTOS firmware.
 
 ### Disassemblers/Decompilers
 
@@ -329,6 +330,7 @@ Validated in CI (markdown lint, awesome-lint, duplicate and ordering checks). A 
 * [HALucinator](https://github.com/embedded-sec/halucinator) - MCU firmware emulation framework that replaces Hardware Abstraction Layer (HAL) functions with high-level models, enabling full firmware execution without physical hardware.
 * [Khost](https://github.com/seclab-fudan/Khost) - KVM-based rehosting that runs MCU firmware near-natively on Arm hardware, with AFL++ and LibAFL fuzzing backends. USENIX Security 2026.
 * [PANDA](https://github.com/panda-re/panda) - Platform for Architecture-Neutral Dynamic Analysis with record/replay functionality and LLVM IR translation for whole-system analysis.
+* [Penguin](https://github.com/rehosting/penguin) - Configuration-based firmware rehosting framework that boots a Linux-based firmware root filesystem in a virtual environment from an editable per-target config, with instrumented analysis of its behavior. NDSS BAR 2025.
 * [Qiling](https://github.com/qilingframework/qiling) - An advanced binary emulation framework supporting cross-platform OS-level emulation for Windows, Linux, Android, BSD, UEFI, and multiple architectures.
 * [Renode](https://renode.io/) - Open-source hardware simulation framework from Antmicro for functional testing and security analysis of embedded firmware without physical hardware.
 * [Styx Emulator](https://github.com/styx-emulator/styx-emulator) - Composable Rust emulation framework for building custom emulators for non-standard targets such as DSPs, coprocessors, and unusual SoCs, with LibAFL bug-finding plugins, a GDB server, and instrumentation for security research.
