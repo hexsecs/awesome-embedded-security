@@ -2469,6 +2469,31 @@
       "url": "https://github.com/firmware-ids/firmware-ids",
       "reason": "Zero-star identifier dataset with no license and a single day of activity; revisit if maintained and adopted.",
       "date": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/p0khrl/HexCore",
+      "reason": "Week-old hardware/firmware toolkit with no recognised open-source license and no track record yet; revisit if licensed and adopted.",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://github.com/isneoz1/opsis",
+      "reason": "Month-old general-purpose reverse-engineering platform, not embedded-specific; revisit if it develops an embedded focus and adoption.",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://github.com/TelcoChisel/TelcoChiselOS",
+      "reason": "Six-star telecom security distro bundling existing SDR/baseband tools; the underlying tools are listed individually.",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://github.com/zekog/oneplus-watch-3-research",
+      "reason": "Single-device reverse-engineering research notes for one smartwatch, not a reusable tool or reference.",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://github.com/gabireze/baseus-bs-oh102-research",
+      "reason": "Single-device reverse-engineering research notes for one USB-C hub, not a reusable tool or reference.",
+      "date": "2027-01-02"
     }
   ]
 }
